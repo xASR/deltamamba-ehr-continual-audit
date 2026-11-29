@@ -1,0 +1,12 @@
+{
+  "status": "partial_saved_val_coverage",
+  "usable_domain_seed_cells": 30,
+  "expected_domain_seed_cells": 192,
+  "thresholds_locked": 60,
+  "sources": {
+    "archived_transplant_val": 60
+  },
+  "full_stream_macros": 0,
+  "rules": "Final checkpoints. Select on VAL logits before opening test outcomes. Preserve ties. Equal-domain means within seed, then equal-seed means and sample SD. A missing arm or domain is never imputed.",
+  "output_sha256": "f9433860912f211cdd51e3573c095bf49f1b0763c9d112cc63e8ef25b521456e"
+}

@@ -1,0 +1,35 @@
+{
+  "acquisition_ap": "archived acquisition VAL checkpoints, scalar AP only",
+  "artifacts": {
+    "acquisition_bridge.csv": {
+      "bytes": 4742,
+      "rows": 32,
+      "sha256": "166bb64b4f829d514886c2efffd8d2f44046893b6068edf48db646108af3f04e"
+    },
+    "anova_totals.csv": {
+      "bytes": 712,
+      "rows": 8,
+      "sha256": "0812991867be13f1e6da914ffe101e6bad896049899823fee45d82ad9102796f"
+    },
+    "cell_ap.csv": {
+      "bytes": 14897,
+      "rows": 80,
+      "sha256": "79953732f44036b4b092d86e26658c25640af67b76e73bc0063498a8bc169759"
+    },
+    "effects.csv": {
+      "bytes": 28296,
+      "rows": 120,
+      "sha256": "7e2c3c2f9290f70aa325b75ca6b80d4197ef4cf043f6bf743ae0e4f5be84e589"
+    }
+  },
+  "input_sha256": "77cb9718b3c75558bcca40f5d929450227cb7e77493edfd982a1f98305690f6c",
+  "interpretation": "VAL-first mechanism diagnostic",
+  "missing_or_extra_prediction_rows": 0,
+  "n_checkpoints": 18,
+  "n_configurations": 90,
+  "protocol_sha256": "1259ed80e25e0dbe375e4f4e66321d412c88478e3ffddd9b8ee9c32b5c738b92",
+  "resampling": "Stratified by patient outcome within dataset/domain, shared across alleles and fixed seeds",
+  "sealed_test_labels_read": false,
+  "split": "val",
+  "status": "complete"
+}

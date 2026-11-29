@@ -1,0 +1,79 @@
+{
+  "bundle_manifest_sha256": "284e37f45c8f4caba07fc03e464807c6e7d7af1176dc3aea5096e68a04cbe240",
+  "expected_prediction_rows": 353583,
+  "extra_prediction_rows": 0,
+  "mechanism_criteria_met": false,
+  "missing_prediction_rows": 0,
+  "n_locked_baselines": 45,
+  "n_phase2_runs": 27,
+  "outputs": {
+    "bootstrap_contrasts.csv": {
+      "bytes": 4787,
+      "sha256": "18a1f1a6d44c2ad412971861f35ff8f6ce4878a0ccfcc38f1aef0495511cb6f6"
+    },
+    "contrasts.tex": {
+      "bytes": 2421,
+      "sha256": "ee16e334945e36db6ad09962ce1d63803c4af6edd4dab003680b108a6bd80612"
+    },
+    "curvature.csv": {
+      "bytes": 4301,
+      "sha256": "74a98bcf5f487291770ecf91a62b306411c8ab73b2477f7f10d48a56d1244514"
+    },
+    "endpoints_by_seed.csv": {
+      "bytes": 1686,
+      "sha256": "24a3795dccc73f4a5c88ae849d925eaa56a68c6373c6a87e33dfc73a962d562f"
+    },
+    "endpoints_summary.csv": {
+      "bytes": 934,
+      "sha256": "e59ff93996e97ce0e3d1e5ed3ff33b8f52a53efe3aacb55f6dddb8832aecc27f"
+    },
+    "metrics_by_seed.csv": {
+      "bytes": 93263,
+      "sha256": "00ef38c74feecc939c30c69b024606ef19c98e11507a336d6643c83c1e1aa990"
+    },
+    "metrics_summary.csv": {
+      "bytes": 50922,
+      "sha256": "78642959004c15def36957ca4964427ce197907fbb7b19ef54ac6f69af45645e"
+    },
+    "performance.tex": {
+      "bytes": 5944,
+      "sha256": "f50462d3e4f7cdf8171f1016a9cd1a559115ce72813e678b17aaab028a94afa9"
+    },
+    "scale_matching.csv": {
+      "bytes": 14380,
+      "sha256": "8e966b665a15fd1faa796f69f692dbc7fa2bb20efa1cafc0fbda4477e85e0abc"
+    },
+    "updates.csv": {
+      "bytes": 9426,
+      "sha256": "6d72457b50ae120e7a8026d9ce56a2fea987d2844100db294ddf16e9ab40dc18"
+    },
+    "updates_summary.csv": {
+      "bytes": 2673,
+      "sha256": "302fb99a9dfb4c6eb21a1878cbdf6b662e31dc4cb13c1ffd8d971f432d6c7499"
+    },
+    "val_drift_by_seed.csv": {
+      "bytes": 3175,
+      "sha256": "554ae3ea242c01d790e4e7f24af1ed64424c2db9e7b2f44be55b0d7961c35f53"
+    },
+    "val_drift_summary.csv": {
+      "bytes": 1760,
+      "sha256": "ee7bb1dfadc3f1fb517479f2cc928583d4a00c145475628b6a2a40ea37b417fb"
+    }
+  },
+  "paired_beats_shuffle_lower_bound": true,
+  "phase1_audit_sha256": "a7aae5c640883bb6eecba4f2c5f53f997c7bb0c8762ec360fd84d52e51c302f3",
+  "primary_positive_lower_bound": false,
+  "protocol_sha256": "4d330ff7978f4e3c6ae88b45401240b740e690604f8b627d47ffe46c6203d7d8",
+  "replicates": 2000,
+  "resampling": "common within dataset, domain and outcome",
+  "scale_matched_stages": 0,
+  "scale_total_stages": 5,
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "smaller_prior_val_value_drift": true,
+  "status": "complete",
+  "verified_prediction_rows": 353583
+}

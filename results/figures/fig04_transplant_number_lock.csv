@@ -1,0 +1,101 @@
+section,statistic,value,expression,source
+fig04_transplant,p12.head parameter share,0.8216078334567597,head / adapter trainable,manuscript_kit/addons/parameter_counts.csv:L5:readout_parameters | manuscript_kit/addons/parameter_counts.csv:L5:adapter_update_trainable
+fig04_transplant,p19.head parameter share,0.82169920656146922,head / adapter trainable,manuscript_kit/addons/parameter_counts.csv:L10:readout_parameters | manuscript_kit/addons/parameter_counts.csv:L10:adapter_update_trainable
+fig04_transplant,val.B to A decay share,0.016674016848681247,decay Shapley / endpoint gap,transplant/scored/val/effects.csv:L117:estimate | transplant/scored/val/effects.csv:L107:estimate
+fig04_transplant,test.B to A decay share,0.010119557657701849,decay Shapley / endpoint gap,transplant/scored/test_descriptive/effects.csv:L117:estimate | transplant/scored/test_descriptive/effects.csv:L107:estimate
+fig04_transplant,val.p12.Shapley H,0.01248889479859811,CSV field,transplant/scored/val/effects.csv:L55:estimate
+fig04_transplant,val.p12.Shapley P,0.0050917144907963868,CSV field,transplant/scored/val/effects.csv:L56:estimate
+fig04_transplant,val.p12.Shapley T,0.0002746583098479638,CSV field,transplant/scored/val/effects.csv:L57:estimate
+fig04_transplant,val.p12.retained gap,0.017855267599242497,CSV field,transplant/scored/val/effects.csv:L47:estimate
+fig04_transplant,val.p19_ab.Shapley H,-0.0056772894356064687,CSV field,transplant/scored/val/effects.csv:L85:estimate
+fig04_transplant,val.p19_ab.Shapley P,0.00068676767837285693,CSV field,transplant/scored/val/effects.csv:L86:estimate
+fig04_transplant,val.p19_ab.Shapley T,-2.3001415462076125e-05,CSV field,transplant/scored/val/effects.csv:L87:estimate
+fig04_transplant,val.p19_ab.retained gap,-0.0050135231726956926,CSV field,transplant/scored/val/effects.csv:L77:estimate
+fig04_transplant,val.p19_ba.Shapley H,-0.013586029128732547,CSV field,transplant/scored/val/effects.csv:L115:estimate
+fig04_transplant,val.p19_ba.Shapley P,-0.0089838174739037702,CSV field,transplant/scored/val/effects.csv:L116:estimate
+fig04_transplant,val.p19_ba.Shapley T,-0.00038271133781949313,CSV field,transplant/scored/val/effects.csv:L117:estimate
+fig04_transplant,val.p19_ba.retained gap,-0.022952557940455837,CSV field,transplant/scored/val/effects.csv:L107:estimate
+fig04_transplant,test.p12.Shapley H,-0.007011661419060765,CSV field,transplant/scored/test_descriptive/effects.csv:L55:estimate
+fig04_transplant,test.p12.Shapley P,0.0053527830337342054,CSV field,transplant/scored/test_descriptive/effects.csv:L56:estimate
+fig04_transplant,test.p12.Shapley T,3.5086886458831255e-05,CSV field,transplant/scored/test_descriptive/effects.csv:L57:estimate
+fig04_transplant,test.p12.retained gap,-0.0016237914988677105,CSV field,transplant/scored/test_descriptive/effects.csv:L47:estimate
+fig04_transplant,test.p19_ab.Shapley H,-0.0046593478868716216,CSV field,transplant/scored/test_descriptive/effects.csv:L85:estimate
+fig04_transplant,test.p19_ab.Shapley P,-0.00070629352596506684,CSV field,transplant/scored/test_descriptive/effects.csv:L86:estimate
+fig04_transplant,test.p19_ab.Shapley T,-1.8942353070659317e-05,CSV field,transplant/scored/test_descriptive/effects.csv:L87:estimate
+fig04_transplant,test.p19_ab.retained gap,-0.0053845837659073359,CSV field,transplant/scored/test_descriptive/effects.csv:L77:estimate
+fig04_transplant,test.p19_ba.Shapley H,-0.0059603244257909749,CSV field,transplant/scored/test_descriptive/effects.csv:L115:estimate
+fig04_transplant,test.p19_ba.Shapley P,-0.0071928521956958194,CSV field,transplant/scored/test_descriptive/effects.csv:L116:estimate
+fig04_transplant,test.p19_ba.Shapley T,-0.00013446505609113202,CSV field,transplant/scored/test_descriptive/effects.csv:L117:estimate
+fig04_transplant,test.p19_ba.retained gap,-0.013287641677577932,CSV field,transplant/scored/test_descriptive/effects.csv:L107:estimate
+fig04_transplant,val.B to A.shapley.H.estimate,-0.013586029128732547,CSV field,transplant/scored/val/effects.csv:L115:estimate
+fig04_transplant,val.B to A.shapley.H.ci_low,-0.035367815623167362,CSV field,transplant/scored/val/effects.csv:L115:ci_low
+fig04_transplant,val.B to A.shapley.H.ci_high,0.0017066153686743849,CSV field,transplant/scored/val/effects.csv:L115:ci_high
+fig04_transplant,val.B to A.main_effect.H.estimate,-0.013599640670586022,CSV field,transplant/scored/val/effects.csv:L108:estimate
+fig04_transplant,val.B to A.main_effect.H.ci_low,-0.035367730498935414,CSV field,transplant/scored/val/effects.csv:L108:ci_low
+fig04_transplant,val.B to A.main_effect.H.ci_high,0.0017789135641764549,CSV field,transplant/scored/val/effects.csv:L108:ci_high
+fig04_transplant,val.B to A.main_effect.P.estimate,-0.0089974290157572388,CSV field,transplant/scored/val/effects.csv:L109:estimate
+fig04_transplant,val.B to A.main_effect.P.ci_low,-0.019912514184544136,CSV field,transplant/scored/val/effects.csv:L109:ci_low
+fig04_transplant,val.B to A.main_effect.P.ci_high,0.00099408162741071926,CSV field,transplant/scored/val/effects.csv:L109:ci_high
+fig04_transplant,val.B to A.main_effect.T.estimate,-0.00039632287967296859,CSV field,transplant/scored/val/effects.csv:L110:estimate
+fig04_transplant,val.B to A.main_effect.T.ci_low,-0.0012710290137988398,CSV field,transplant/scored/val/effects.csv:L110:ci_low
+fig04_transplant,val.B to A.main_effect.T.ci_high,0.0001602479907293924,CSV field,transplant/scored/val/effects.csv:L110:ci_high
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_ewc_context.estimate,-0.0087658097075046515,CSV field,transplant/scored/val/effects.csv:L118:estimate
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_ewc_context.ci_low,-0.018573049601346935,CSV field,transplant/scored/val/effects.csv:L118:ci_low
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_ewc_context.ci_high,0.0013316227158949125,CSV field,transplant/scored/val/effects.csv:L118:ci_high
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_sgfc_context.estimate,-0.0068752108491141606,CSV field,transplant/scored/val/effects.csv:L119:estimate
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_sgfc_context.ci_low,-0.017239397339561948,CSV field,transplant/scored/val/effects.csv:L119:ci_low
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_sgfc_context.ci_high,0.002980145537580481,CSV field,transplant/scored/val/effects.csv:L119:ci_high
+fig04_transplant,val.B to A.shapley.H.seed 11,0.0043412945081150942,CSV field,transplant/scored/val/effects.csv:L115:seed_11
+fig04_transplant,val.B to A.main_effect.H.seed 11,0.0043122474007802961,CSV field,transplant/scored/val/effects.csv:L108:seed_11
+fig04_transplant,val.B to A.main_effect.P.seed 11,-0.0073767787681516123,CSV field,transplant/scored/val/effects.csv:L109:seed_11
+fig04_transplant,val.B to A.main_effect.T.seed 11,-0.0002747964734903241,CSV field,transplant/scored/val/effects.csv:L110:seed_11
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_ewc_context.seed 11,-0.008179768105253421,CSV field,transplant/scored/val/effects.csv:L118:seed_11
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_sgfc_context.seed 11,-0.0085534945582804722,CSV field,transplant/scored/val/effects.csv:L119:seed_11
+fig04_transplant,val.B to A.shapley.H.seed 23,0.014197468032355474,CSV field,transplant/scored/val/effects.csv:L115:seed_23
+fig04_transplant,val.B to A.main_effect.H.seed 23,0.014139494230389481,CSV field,transplant/scored/val/effects.csv:L108:seed_23
+fig04_transplant,val.B to A.main_effect.P.seed 23,-0.0095133377115620213,CSV field,transplant/scored/val/effects.csv:L109:seed_23
+fig04_transplant,val.B to A.main_effect.T.seed 23,-0.00031913525250854002,CSV field,transplant/scored/val/effects.csv:L110:seed_23
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_ewc_context.seed 23,0.003296378296116953,CSV field,transplant/scored/val/effects.csv:L118:seed_23
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_sgfc_context.seed 23,-0.0069173082080274395,CSV field,transplant/scored/val/effects.csv:L119:seed_23
+fig04_transplant,val.B to A.shapley.H.seed 47,-0.059296849926668213,CSV field,transplant/scored/val/effects.csv:L115:seed_47
+fig04_transplant,val.B to A.main_effect.H.seed 47,-0.059250663642927845,CSV field,transplant/scored/val/effects.csv:L108:seed_47
+fig04_transplant,val.B to A.main_effect.P.seed 47,-0.010102170567558084,CSV field,transplant/scored/val/effects.csv:L109:seed_47
+fig04_transplant,val.B to A.main_effect.T.seed 47,-0.00059503691302004169,CSV field,transplant/scored/val/effects.csv:L110:seed_47
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_ewc_context.seed 47,-0.021414039313377486,CSV field,transplant/scored/val/effects.csv:L118:seed_47
+fig04_transplant,val.B to A.w_o_control.w_o_sgfc_in_sgfc_context.seed 47,-0.00515482978103457,CSV field,transplant/scored/val/effects.csv:L119:seed_47
+fig04_transplant,test.B to A.shapley.H.estimate,-0.0059603244257909749,CSV field,transplant/scored/test_descriptive/effects.csv:L115:estimate
+fig04_transplant,test.B to A.shapley.H.ci_low,-0.014203158691753518,CSV field,transplant/scored/test_descriptive/effects.csv:L115:ci_low
+fig04_transplant,test.B to A.shapley.H.ci_high,0.0012131219236372786,CSV field,transplant/scored/test_descriptive/effects.csv:L115:ci_high
+fig04_transplant,test.B to A.main_effect.H.estimate,-0.0059564497636342764,CSV field,transplant/scored/test_descriptive/effects.csv:L108:estimate
+fig04_transplant,test.B to A.main_effect.H.ci_low,-0.01421135083274251,CSV field,transplant/scored/test_descriptive/effects.csv:L108:ci_low
+fig04_transplant,test.B to A.main_effect.H.ci_high,0.0012324648901661398,CSV field,transplant/scored/test_descriptive/effects.csv:L108:ci_high
+fig04_transplant,test.B to A.main_effect.P.estimate,-0.0071889775335391192,CSV field,transplant/scored/test_descriptive/effects.csv:L109:estimate
+fig04_transplant,test.B to A.main_effect.P.ci_low,-0.013391880340401759,CSV field,transplant/scored/test_descriptive/effects.csv:L109:ci_low
+fig04_transplant,test.B to A.main_effect.P.ci_high,-0.0028763006516645223,CSV field,transplant/scored/test_descriptive/effects.csv:L109:ci_high
+fig04_transplant,test.B to A.main_effect.T.estimate,-0.00013059039393441738,CSV field,transplant/scored/test_descriptive/effects.csv:L110:estimate
+fig04_transplant,test.B to A.main_effect.T.ci_low,-0.00047435917423647707,CSV field,transplant/scored/test_descriptive/effects.csv:L110:ci_low
+fig04_transplant,test.B to A.main_effect.T.ci_high,0.00017057914362640257,CSV field,transplant/scored/test_descriptive/effects.csv:L110:ci_high
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_ewc_context.estimate,-0.0040878261674607798,CSV field,transplant/scored/test_descriptive/effects.csv:L118:estimate
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_ewc_context.ci_low,-0.009495721212955199,CSV field,transplant/scored/test_descriptive/effects.csv:L118:ci_low
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_ewc_context.ci_high,-0.00063598523852930724,CSV field,transplant/scored/test_descriptive/effects.csv:L118:ci_high
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_sgfc_context.estimate,-0.0049340985006499638,CSV field,transplant/scored/test_descriptive/effects.csv:L119:estimate
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_sgfc_context.ci_low,-0.010350941247251565,CSV field,transplant/scored/test_descriptive/effects.csv:L119:ci_low
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_sgfc_context.ci_high,-0.00083389559345482334,CSV field,transplant/scored/test_descriptive/effects.csv:L119:ci_high
+fig04_transplant,test.B to A.shapley.H.seed 11,2.4107241770161825e-05,CSV field,transplant/scored/test_descriptive/effects.csv:L115:seed_11
+fig04_transplant,test.B to A.main_effect.H.seed 11,5.8221457195601484e-05,CSV field,transplant/scored/test_descriptive/effects.csv:L108:seed_11
+fig04_transplant,test.B to A.main_effect.P.seed 11,-0.0025840020311614711,CSV field,transplant/scored/test_descriptive/effects.csv:L109:seed_11
+fig04_transplant,test.B to A.main_effect.T.seed 11,-1.8943462465087491e-05,CSV field,transplant/scored/test_descriptive/effects.csv:L110:seed_11
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_ewc_context.seed 11,-0.00094181566388125415,CSV field,transplant/scored/test_descriptive/effects.csv:L118:seed_11
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_sgfc_context.seed 11,-0.0024661626730438507,CSV field,transplant/scored/test_descriptive/effects.csv:L119:seed_11
+fig04_transplant,test.B to A.shapley.H.seed 23,-0.0016292585646557091,CSV field,transplant/scored/test_descriptive/effects.csv:L115:seed_23
+fig04_transplant,test.B to A.main_effect.H.seed 23,-0.0016253831998223542,CSV field,transplant/scored/test_descriptive/effects.csv:L108:seed_23
+fig04_transplant,test.B to A.main_effect.P.seed 23,-0.0047950158552999,CSV field,transplant/scored/test_descriptive/effects.csv:L109:seed_23
+fig04_transplant,test.B to A.main_effect.T.seed 23,-0.00027183231829001897,CSV field,transplant/scored/test_descriptive/effects.csv:L110:seed_23
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_ewc_context.seed 23,-0.0041969390692331576,CSV field,transplant/scored/test_descriptive/effects.csv:L118:seed_23
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_sgfc_context.seed 23,-0.0056403966245303361,CSV field,transplant/scored/test_descriptive/effects.csv:L119:seed_23
+fig04_transplant,test.B to A.shapley.H.seed 47,-0.016275821954487377,CSV field,transplant/scored/test_descriptive/effects.csv:L115:seed_47
+fig04_transplant,test.B to A.main_effect.H.seed 47,-0.016302187548276077,CSV field,transplant/scored/test_descriptive/effects.csv:L108:seed_47
+fig04_transplant,test.B to A.main_effect.P.seed 47,-0.014187914714155987,CSV field,transplant/scored/test_descriptive/effects.csv:L109:seed_47
+fig04_transplant,test.B to A.main_effect.T.seed 47,-0.00010099540104814564,CSV field,transplant/scored/test_descriptive/effects.csv:L110:seed_47
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_ewc_context.seed 47,-0.0071247237692679266,CSV field,transplant/scored/test_descriptive/effects.csv:L118:seed_47
+fig04_transplant,test.B to A.w_o_control.w_o_sgfc_in_sgfc_context.seed 47,-0.0066957362043757046,CSV field,transplant/scored/test_descriptive/effects.csv:L119:seed_47

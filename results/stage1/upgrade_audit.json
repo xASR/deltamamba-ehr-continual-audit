@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "protocol_sha256": "4d330ff7978f4e3c6ae88b45401240b740e690604f8b627d47ffe46c6203d7d8",
+  "locked_primary_status": "inconclusive",
+  "locked_primary_interval": [
+    -0.0037063484220436925,
+    0.008350567068341376
+  ],
+  "n_prediction_runs": 78,
+  "protected_file_count": 645,
+  "workload_scope": "Descriptive final-stage, per-domain test ROC operating points; one alert per patient",
+  "late_start_raw_status": "unidentifiable; original first ICULOS dropped by event compression",
+  "late_start_literal_test_kept": 0,
+  "hour2_sensitivity": "first usable time equals hour 2; this is a different cohort definition",
+  "high_lambda_plateau_status": "unverifiable; candidate incoming/retained VAL AP and drift absent",
+  "gradient_check": "reverse triangle bound for the archived score's 64-record eval-mode TRAIN probe",
+  "tests_holm": "Four centered two-sided patient-bootstrap p values; Holm familywise adjustment",
+  "phase1_score_audit_sha256": "a7aae5c640883bb6eecba4f2c5f53f997c7bb0c8762ec360fd84d52e51c302f3",
+  "phase2_score_audit_sha256": "c7ff13a14589fe83435e997c0abd8867de17aaadf112d7b9ba49fcdbd1b3b812",
+  "script_sha256": "90765c1665b8b6569156d2f58470f6b777877699c2173b07fce0a9fe9c03176e",
+  "numpy_version": "2.5.3",
+  "code_audit": {
+    "phase1_code_sha256": "4061de88fedb66fd606811de456a688f29c11f27f0339f3edd8b276e4cd1cb42",
+    "frozen_nonadapter_backbone": true,
+    "fisher_estimator": "exact Bernoulli model-label expectation per sampled input, averaged on current TRAIN",
+    "fisher_sample": 256,
+    "fisher_online_discount": 0.9,
+    "fisher_accumulation": "F_t + 0.9 * F_previous at selected checkpoint; reset anchor to latest",
+    "fisher_penalized_sgfc": [
+      "theta",
+      "w_b",
+      "w_c",
+      "w_q"
+    ],
+    "fisher_penalized_ewc": [
+      "theta",
+      "w_b",
+      "w_c",
+      "w_q",
+      "w_o",
+      "all head parameters"
+    ],
+    "fisher_loss": "lambda/2 times the importance-weighted squared displacement divided by (trace+1e-12)",
+    "unconsolidated_sgfc": [
+      "w_o effective projection",
+      "all head parameters",
+      "zero-importance coordinates"
+    ],
+    "grud_implementation": "manual sequential PyTorch step loop in GRUD.forward",
+    "p19_eligible_endpoint": "first positive challenge label hour + 6 > 12 and <= last observed raw ICULOS; discard first-row positives and require contiguous raw hours through hour 12"
+  },
+  "protected_inputs_after_match": true,
+  "outputs": {
+    "clinical_workload_by_seed.csv": {
+      "rows": 384,
+      "sha256": "33ee210f2be24cc69c4c6494b1e95c5e1888a22f931a7e03a2bbf87ecdc97cad"
+    },
+    "clinical_workload_by_domain.csv": {
+      "rows": 128,
+      "sha256": "350a48b4ca5e5b593ce7c1b9944be31e2316234bd21888de166ff31a9a768966"
+    },
+    "clinical_workload_stream_macro.csv": {
+      "rows": 48,
+      "sha256": "1a61c8f947cb7627fdd8e93bba49a6de1baca7995fa890234563c2d8fe49059a"
+    },
+    "p19_first_usable_hour_counts.csv": {
+      "rows": 4,
+      "sha256": "95d07aae7f144d78a2453f116c24a0c271ccb7b1c2db2d57a2fd56eb6b0bc851"
+    },
+    "p19_hour2_by_seed.csv": {
+      "rows": 96,
+      "sha256": "6997149cad7112334cbfe19ab442d46a3f032f39dc311db12defb300d033793d"
+    },
+    "p19_hour2_summary.csv": {
+      "rows": 32,
+      "sha256": "bf741ab51cd301bdb6ede2f6677e29d7a2bee06788e3cb0bfc23516ecd272b2c"
+    },
+    "p19_hour2_composite_contrasts.csv": {
+      "rows": 2,
+      "sha256": "ee2e3e14b3800221822e4851f7e455582505a8dee560e461ac7bcfbaa48cf2af"
+    },
+    "holm_phase1_bwt.csv": {
+      "rows": 4,
+      "sha256": "eefa486dbaac6d12c238fc003ba98fd361101a10463e1caeff8ce5b38fe4b9cc"
+    },
+    "seq_ft_forgetting_by_seed.csv": {
+      "rows": 39,
+      "sha256": "5af824bc1a490ce6f5fcfe475e99dbff5a87d1e5a73a6796ee76c1f43ce2429a"
+    },
+    "seq_ft_forgetting_summary.csv": {
+      "rows": 13,
+      "sha256": "e9a97d5de75c5cbe2b985bc02de90ceadd7d07b81656ffcadb0c3c420be828b7"
+    },
+    "sgfc_high_lambda.csv": {
+      "rows": 15,
+      "sha256": "b186c9a37e96874a1dd061c776a1b5f793f23df099ff80f2f360f10ddbfc005f"
+    },
+    "schedule_value_summary.csv": {
+      "rows": 10,
+      "sha256": "786f92596e347d60ccb41f35fd4aca815a8583398d599918d4fd4afbd6ccc376"
+    },
+    "parameter_counts.csv": {
+      "rows": 10,
+      "sha256": "1d0b103e80f0e65903e8125a33d82c89b16668489e36cab3a5b196693cc9ed4c"
+    },
+    "transplant_checkpoint_receipts.csv": {
+      "rows": 12,
+      "sha256": "a847a2a325ca03e00b04ceb4b2788725584d374c4dc539801080e65d2cce8258"
+    },
+    "transplant_timing_reference.csv": {
+      "rows": 6,
+      "sha256": "c05dfa68c5890534fe6d5cc1316f9d1ab98cf4f492f33608237f0562dd6cb8e2"
+    }
+  }
+}

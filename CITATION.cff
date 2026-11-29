@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this code and results archive when you reuse it."
+type: software
+title: "DeltaMamba-EHR continual ICU prediction audit"
+authors:
+  - name: "DeltaMamba-EHR Study Team"
+repository-code: "https://github.com/xASR/deltamamba-ehr-continual-audit"
+license: MIT
+keywords:
+  - continual learning
+  - intensive care
+  - electronic health records
+  - state space models

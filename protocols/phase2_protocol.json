@@ -1,0 +1,110 @@
+{
+  "datasets": {
+    "p12": {
+      "artifact_sha256": "69c08c4cad80a96b8ef9334318ac75898c370bf28affd13e4d770f732935b3ee",
+      "manifest_sha256": "b9f56247ba0247a2106779a1a6baa8aabb7609ac5abd7f736256918408a26056"
+    },
+    "p19": {
+      "artifact_sha256": "5835aafa96e43031e30ea9d9bc5234383b2d65761b369e5c6ff8fcbaf9ffde74",
+      "manifest_sha256": "be2032f36be81acbdb69d641c52c26aa288864f0b06dfc46fe6876316dbaafc5"
+    }
+  },
+  "endpoints": {
+    "bootstrap": "2000 stratified paired patient draws, fixed positive/negative counts within each hospital or ICU. Reuse each hospital draw across both stream directions, all arms, seeds and stages. Mean fixed-seed contrasts per draw. Percentile 2.5/97.5, PCG64, original locked per-dataset/domain derivation with base seed 20261127. Conditional on these fitted seeds and reused cohorts.",
+    "decision": "Support a benefit on the primary endpoint only if its 95% lower limit exceeds zero. Support the prespecified schedule-specific pattern only if primary and paired-minus-shuffled P19 lower limits both exceed zero and paired has smaller mean prior-VAL value RMS. Report all signs/intervals and both drift components regardless. For overlapping-zero intervals report inconclusive; no equivalence inference or alternate primary endpoint.",
+    "mechanistic_control": "Same P19 composite, paired minus shuffled. Prior-VAL value drift is the unweighted mean of the six P19 seed-direction RMS values per arm.",
+    "primary": "Paired minus locked Decoupled+LwF in mean AP of four final P19 cells. Within each seed weight AB retained A, AB post-update B, BA retained B and BA post-update A equally; then average over the three seeds. AP uses per-cell patient rankings and ties, with no pooling across hospitals.",
+    "secondary": "Forward P12 final macro AP across all four ICU domains vs locked Decoupled+LwF. Also report paired minus shuffled. P19 cell-specific and other comparator intervals and Part-A BWT contrasts are descriptive."
+  },
+  "execution": "Two isolated workers on GPU 0 and 1, each using local cuda:0. All new work stays in phase2_results. Preserve stage caches for restart. Final ZIP inventory contains 27 metrics, 27 predictions, 5 decisions and the protocol, archived targets and bundle receipt. The offline scorer uses sealed labels only after the full committed bundle is present.",
+  "implementation_lf_sha256": {
+    "phase2_common.py": "fa48a4a28ef7541928aed5b6f4f7cf0c5d3821a3567d470447e174f2a83d0acd",
+    "phase2_run.py": "7fdb7510816dafe1a592f928fddaf3f0066948ad1ffe36839a9930bc6486275c",
+    "score_phase2.py": "6b13dddf13db67639198a4026fecb22a1bbae3003b1bfed4c86e7e8563042370"
+  },
+  "interpretation": "The design followed inspection of Phase-1 test results. The same patients supply paired within-benchmark follow-up evidence. External or untouched-cohort confirmation remains outstanding. An archive digest establishes file identity; it is not an independent timestamp authority.",
+  "locked_at_Asia_Dhaka": "2026-11-28T03:50:12+06:00",
+  "locked_at_utc": "2026-11-27T21:50:12+00:00",
+  "offline_phase1_audit_sha256": "a7aae5c640883bb6eecba4f2c5f53f997c7bb0c8762ec360fd84d52e51c302f3",
+  "offline_phase1_scorer_sha256": "98595db8cac6e399b88dd3a7d78b92bcf4ca00f9ee54a9fc0db017cf28ebf452",
+  "part_a": {
+    "arrival": "Independently for each stream and logical arrival; use the same coefficient across its three seeds. Every candidate for a seed starts from its same selected immediately preceding state. Each later P12 search uses the preceding winner, while the EWC target follows the original EWC path.",
+    "failure": "Exclude candidates with nonfinite fits or nonpositive scalar ratios. If no candidate meets tolerance, log matched=false and use the closest valid choice for the next arrival. If none are valid, halt. Interpret full-stream scale matching only when each arrival in that stream passes.",
+    "fisher": "Locked exact diagonal Fisher on 256 TRAIN patients, microbatch 4, online consolidation with the original anchors.",
+    "gradient_probe": "At each finite candidate's VAL-selected checkpoint, measure norm(grad weighted SGFC penalty)/norm(grad mean BCE) on all currently trainable adapter/head tensors, 64 fixed current TRAIN IDs, dropout off, before clipping. This is descriptive. Phase-1 metrics supply the EWC scalar target and contain no historical EWC gradient norms.",
+    "grid": [
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0
+    ],
+    "hypothesis": "At the same realized scalar penalty-to-BCE scale, effective-projection SGFC may change retained AP and final BWT relative to shared-lambda SGFC and EWC. Matching objective magnitudes does not imply matched gradients.",
+    "midpoint": "If no grid point is eligible, test at most one geometric midpoint between adjacent finite grid lambdas that bracket 1 on the early group ratio. Choose the bracket minimizing its larger absolute early log ratio, breaking ties by the lower endpoint.",
+    "report": "Final BWT (macro final AP minus own acquisition AP on prior domains) against EWC, nominal SGFC and adapter_naive. Report every candidate, selection, realized ratios and failure.",
+    "selection": "Divide each candidate scale by its corresponding EWC scale for each seed. For each scale form the geometric mean across three seeds. Eligibility: both group ratios in [0.8,1.25] and all six individual ratios in [0.5,2.0]. Prefer eligible candidates, then minimize the larger absolute log group ratio, then use the smaller lambda. No AP-based ranking of lambdas.",
+    "target": "Per seed and arrival, archived Decoupled EWC lambda=100 history of end-of-epoch penalty divided by incoming VAL BCE, from phase1_targets.json.",
+    "two_scales": [
+      "geometric mean of VAL penalty/BCE at epochs 1 through 5",
+      "VAL penalty/BCE at the earliest best incoming VAL AP checkpoint"
+    ],
+    "workload": "15 seed-arrival combinations; 75 base-grid candidate fits plus up to 15 midpoint fits. Retain the winning existing candidate; no extra refit."
+  },
+  "part_b": {
+    "curvature": "For q equal to factual f or the arm's v, C_q=mean_i sigmoid(q_i/T)*(1-sigmoid(q_i/T))*||grad_P q_i||_2^2 at the incoming checkpoint in eval mode. P is exactly the shared trainable adapter and head. Compute individual gradients on 64 unique incoming TRAIN IDs ordered by SHA-256('phase2-probe-v1|stream|seed|stage|record_id'), identically across arms. alpha=C_f/C_v, fixed for the stage. Both traces must be finite and >1e-12; abort on degeneracy.",
+    "decomposition": "f is the factual binary logit. b=f(median reference, schedule, recipient statics, recipient landmark). v=f-b. For the paired reference only valid observed dynamic values are replaced by source-TRAIN medians; all other tensor entries are preserved.",
+    "diagnostic": "For every prior domain, evaluate both arms on the same patients' own schedules from VAL. Report sqrt(mean((v_current-v_acquisition)^2)) and the analogous b RMS. Preserve every prior domain at every later arrival.",
+    "dropout": "Teacher and validation use eval mode. During training reuse one factual/neutral dropout draw per record via RNG replay. Only the locked readout head uses dropout, after sequence pooling.",
+    "hypothesis": "Preserving the change in logit due to observed values at a patient's own sampling schedule improves the final two-hospital AP composite relative to locked full-logit LwF; schedule specificity also predicts an advantage over the shuffled control and smaller prior-VAL value-contrast drift.",
+    "objective": "mean BCE(y,f) + alpha * T^2 * mean KL(Bernoulli(sigmoid(v_teacher/T)) || Bernoulli(sigmoid(v_student/T))); T=2.",
+    "shuffle": "Change only the schedule that generates b. Each fixed TRAIN and VAL donor mapping is a separate seed/stream/arrival-specific derangement, shared by teacher and student. Stable length-then-ID sorting, consecutive buckets of 64, merge singleton tail, random single cycle per bucket. Keep the factual recipient values/schedule, recipient statics and landmark; drop donor events outside its recipient landmark. Distinct patients may share the same sampling pattern.",
+    "teacher": "Copy the incoming model function by caching its eval-mode contrasts before the update. Supervised BCE and distillation gradients use only the incoming TRAIN split. VAL caches provide diagnostic objective ratios; checkpoint selection uses factual incoming VAL AP.",
+    "workload": "18 stream/seed/arm trajectories, containing 30 actual arm-stage updates. The optional one-epoch TRAIN/VAL timing probe on p19_ba seed 11 writes only timing diagnostics."
+  },
+  "phase1_code_sha256": "4061de88fedb66fd606811de456a688f29c11f27f0339f3edd8b276e4cd1cb42",
+  "phase1_lambda_lock_sha256": "2bdd2388522c9998bedc5001ba5b46c63b89e583a13c332a95840f4e0db9f566",
+  "phase1_targets_sha256": "91cc45cfc726df02ad9e084a4c0c6590e090fb58ae2ac778fc16f126165ec7e1",
+  "schema": 1,
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "source_and_updates": {
+    "landmarks_h": {
+      "p12": 48,
+      "p19": 12
+    },
+    "phase1_reference": "288 locked runs. The offline contrasts reuse 45 relevant Decoupled receipts (adapter_naive, ewc, lwf, sgfc, seq_ft).",
+    "precision": "FP32 model and affine scan, deterministic CUDA, TF32 off. Norms/trace sums use FP64 accumulation outside the forward model.",
+    "preprocessing": "Original ragged data and frozen source scaler. Recompute raw channel medians on finite observed entries from Stage-1 TRAIN only. Use the locked fitter's zero fallback for never-observed channels. Require exact agreement with checkpoint medians and positive IQR. The median maps to zero in scaled coordinates.",
+    "selection_access": "TRAIN/VAL only. Source, matching decisions, dropout convention and curvature coefficients fixed before any sealed prediction pass. Replay old checkpoints after locking to export pre-arrival and post-update sealed predictions; test labels remain offline.",
+    "source": "Check raw bytes against the digest shared by the five archived methods for every stream and seed before loading a mounted checkpoint. Validate the checkpoint identity. A missing source can use the original trainer in an isolated directory only when its bytes reproduce the archived digest.",
+    "updates": "Same rank-4 adapter and head trainables as archived LwF/EWC/SGFC; all three new arms freeze the same backbone. AdamW, learning rate 0.001, weight decay 0.0001, gradient clip 1. Effective batch 64, locked length bucketing, 8192-token microbatch limit (both lengths for shuffle), 15 update epochs maximum, patience 5, earliest strict maximum of current-domain VAL AP. Original source used 25 epochs maximum."
+  },
+  "status": "locked before any Phase-2 study-data training, predictions or scoring",
+  "streams": {
+    "p12": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "p19_ab": [
+      "A",
+      "B"
+    ],
+    "p19_ba": [
+      "B",
+      "A"
+    ]
+  },
+  "study": "DeltaMamba-EHR post-diagnostic extension",
+  "timing": "decoupled",
+  "trajectories": {
+    "paired": 9,
+    "sgfc_matched": 9,
+    "shuffled": 9,
+    "total": 27
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "acquisition_ap": "recomputed from archived acquisition logits",
+  "artifacts": {
+    "acquisition_bridge.csv": {
+      "bytes": 6843,
+      "rows": 32,
+      "sha256": "5137f448c87e32427c2bc4129df0a71e37f03da8acea34835c44b99ea0c0b505"
+    },
+    "anova_totals.csv": {
+      "bytes": 822,
+      "rows": 8,
+      "sha256": "6e1eeb43f9b9fb17196a5b4ceaa649d75bbbbdfd8132f4b726f31d0594260aae"
+    },
+    "cell_ap.csv": {
+      "bytes": 15979,
+      "rows": 80,
+      "sha256": "d6e00487e9559ffe1e91b02b0eec76a997d8013d090510196bd9bb18dc1b5f25"
+    },
+    "effects.csv": {
+      "bytes": 30271,
+      "rows": 120,
+      "sha256": "c409231123e26e8d570f646aa2680a0b2d2ac72aa168e6f094c58274b6f46e33"
+    }
+  },
+  "input_sha256": "77cb9718b3c75558bcca40f5d929450227cb7e77493edfd982a1f98305690f6c",
+  "interpretation": "descriptive retrospective test diagnostic",
+  "missing_or_extra_prediction_rows": 0,
+  "n_checkpoints": 18,
+  "n_configurations": 90,
+  "protocol_sha256": "1259ed80e25e0dbe375e4f4e66321d412c88478e3ffddd9b8ee9c32b5c738b92",
+  "resampling": "Stratified by patient outcome within dataset/domain, shared across alleles and fixed seeds",
+  "sealed_test_labels_read": true,
+  "split": "test_descriptive",
+  "status": "complete"
+}

@@ -1,0 +1,3 @@
+cohort,method,reference,estimate,paired_ap,reference_ap,ci_low,ci_high,replicates,analysis,status
+first_usable_hour_equals_2,paired,lwf,0.0008702424519278495,0.15943646048336813,0.15856621803144028,-0.0056833415669804675,0.006574643923154692,2000,descriptive sensitivity,inconclusive
+first_usable_hour_equals_2,paired,shuffled,0.011152490707583979,0.15943646048336813,0.14828396977578415,0.003743959229430326,0.019314663314660394,2000,descriptive sensitivity,positive

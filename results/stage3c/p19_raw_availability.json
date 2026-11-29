@@ -1,0 +1,9 @@
+{
+  "status": "absent_in_checked_workspace",
+  "scope": "Research workspace and parent Codex project tree, excluding dependency and VCS caches",
+  "files_checked": 56539,
+  "zip_inventories_checked": 167,
+  "psv_sources_found": 0,
+  "scan_errors": 0,
+  "raw_downloads": 0
+}

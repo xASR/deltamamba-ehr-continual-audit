@@ -1,0 +1,14 @@
+dataset,partition,reason,n
+p12,A,none,0
+p12,B,none,0
+p12,C,none,0
+p19,A,first_hour_positive_left_censored,14
+p19,A,onset_after_recorded_followup,2
+p19,A,sepsis_at_or_before_landmark,131
+p19,A,shorter_than_12h,371
+p19,A,starts_after_landmark,47
+p19,B,first_hour_positive_left_censored,1
+p19,B,onset_after_recorded_followup,13
+p19,B,sepsis_at_or_before_landmark,74
+p19,B,shorter_than_12h,525
+p19,B,starts_after_landmark,7

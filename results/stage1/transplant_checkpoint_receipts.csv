@@ -1,0 +1,13 @@
+stream,seed,method,relative_output_path,checkpoint_bytes,checkpoint_sha256,local_checkpoint_verified,present_when_phase1_rate_swap_ran
+p12,11,ewc,runs/p12/decoupled/ewc/seed_11/final.pt,155779,ba32306c2cc4caefeb638e076b4736bfe0270c90753eab932f05070ed1b801ad,False,True
+p12,11,sgfc,runs/p12/decoupled/sgfc/seed_11/final.pt,155779,2d0a619198ef7b02408cbe6bbf9434cbfafd1ea829c4ff1aab5024ff35809276,False,True
+p12,23,ewc,runs/p12/decoupled/ewc/seed_23/final.pt,155779,bd77600b6ff302503d87d2f8298ad4b84180b2ee224cbb416f9d72f0e30ff8b4,False,True
+p12,23,sgfc,runs/p12/decoupled/sgfc/seed_23/final.pt,155779,78ae696b041bdcc33f466909cde98a58735c8770b9de3e51e900330f94af7a95,False,True
+p12,47,ewc,runs/p12/decoupled/ewc/seed_47/final.pt,155779,169076fba1bb6e831324dd72d05ec4ed0c93b09195ca58965ea30b0244ede306,False,True
+p12,47,sgfc,runs/p12/decoupled/sgfc/seed_47/final.pt,155779,e99b2639de5c380878b4628c2506835843b5345a87bb9eb79f16c0f836960a45,False,True
+p19_ba,11,ewc,runs/p19_ba/decoupled/ewc/seed_11/final.pt,138115,5df10b5b86f4a8b5f83b1f8bd66ea74617685a5eb42aa151001758c95f96206e,False,True
+p19_ba,11,sgfc,runs/p19_ba/decoupled/sgfc/seed_11/final.pt,138115,21342e8beba141250ed41a4b623a449b905f56137afaf0a9836dbd8342d4a432,False,True
+p19_ba,23,ewc,runs/p19_ba/decoupled/ewc/seed_23/final.pt,138115,209de48f05a0d3ed8eebc95feb32211bba2d7318cb43ec254dda91142e0110b8,False,True
+p19_ba,23,sgfc,runs/p19_ba/decoupled/sgfc/seed_23/final.pt,138115,e7491639b3b9462fa9a5febfdcd10faf8bd0a451a91cfb29012ad7173799a1de,False,True
+p19_ba,47,ewc,runs/p19_ba/decoupled/ewc/seed_47/final.pt,138115,e313e146f27e7ac3349d2da3cacbcfc6605d2818f8f8a4104056d4f9782918f5,False,True
+p19_ba,47,sgfc,runs/p19_ba/decoupled/sgfc/seed_47/final.pt,138115,955dadb5aeaf0712fbbed466785dfa2b4e92db07e2798e4f5748696f4f30f276,False,True

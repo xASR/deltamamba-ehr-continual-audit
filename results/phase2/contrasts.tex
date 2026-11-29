@@ -1,0 +1,38 @@
+\begin{table*}[t]
+\centering
+\caption{Post-diagnostic paired contrasts in average precision.}
+\label{tab:deltamamba-phase2-contrasts}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llllrrr}
+\toprule
+Stream & Measure & Method & Reference & Effect & Lower 95\% & Upper 95\% \\
+\midrule
+p19\_both & four\_component\_final\_ap & paired & lwf & 0.00276 & -0.00371 & 0.00835 \\
+p19\_both & four\_component\_final\_ap & paired & shuffled & 0.01244 & 0.00520 & 0.02009 \\
+p19\_both & four\_component\_final\_ap & paired & ewc & -0.00008 & -0.00601 & 0.00620 \\
+p19\_both & four\_component\_final\_ap & paired & seq\_ft & -0.00177 & -0.00843 & 0.00529 \\
+p19\_both & four\_component\_final\_ap & paired & adapter\_naive & 0.00474 & -0.00151 & 0.01256 \\
+p19\_both & four\_component\_final\_ap & paired & sgfc & 0.00590 & -0.00099 & 0.01330 \\
+p12 & final\_all\_domain\_ap & paired & lwf & -0.01404 & -0.02802 & 0.00254 \\
+p19\_ab & retained\_ap & paired & lwf & -0.00719 & -0.01605 & 0.00183 \\
+p19\_ab & post\_update\_ap & paired & lwf & 0.00274 & -0.00807 & 0.01258 \\
+p19\_ba & retained\_ap & paired & lwf & -0.00341 & -0.02040 & 0.01298 \\
+p19\_ba & post\_update\_ap & paired & lwf & 0.01889 & 0.00404 & 0.03201 \\
+p12 & final\_all\_domain\_ap & paired & shuffled & -0.01058 & -0.02185 & 0.00079 \\
+p19\_ab & retained\_ap & paired & shuffled & -0.01037 & -0.01991 & -0.00067 \\
+p19\_ab & post\_update\_ap & paired & shuffled & 0.01072 & 0.00023 & 0.02188 \\
+p19\_ba & retained\_ap & paired & shuffled & -0.00310 & -0.02242 & 0.01721 \\
+p19\_ba & post\_update\_ap & paired & shuffled & 0.05250 & 0.02958 & 0.07535 \\
+p12 & final\_bwt & sgfc\_matched & ewc & -0.00809 & -0.01580 & 0.00306 \\
+p12 & final\_bwt & sgfc\_matched & sgfc & -0.00675 & -0.01737 & 0.00690 \\
+p12 & final\_bwt & sgfc\_matched & adapter\_naive & -0.00513 & -0.01505 & 0.00582 \\
+p19\_ab & final\_bwt & sgfc\_matched & ewc & -0.00538 & -0.01239 & 0.00317 \\
+p19\_ab & final\_bwt & sgfc\_matched & sgfc & 0.00000 & -0.00000 & 0.00000 \\
+p19\_ab & final\_bwt & sgfc\_matched & adapter\_naive & 0.00634 & -0.00066 & 0.01501 \\
+p19\_ba & final\_bwt & sgfc\_matched & ewc & -0.01329 & -0.02509 & -0.00456 \\
+p19\_ba & final\_bwt & sgfc\_matched & sgfc & 0.00000 & -0.00000 & 0.00000 \\
+p19\_ba & final\_bwt & sgfc\_matched & adapter\_naive & -0.00169 & -0.00617 & 0.00178 \\
+\bottomrule
+\end{tabular}
+\end{table*}

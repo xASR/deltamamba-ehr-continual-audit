@@ -1,0 +1,5 @@
+hospital,subset,n,no_events,first_usable_gt1_count,first_usable_gt1_fraction_all,first_usable_gt1_fraction_nonempty,first_usable_at2_count,first_usable_gt2_count,raw_first_iculos_gt1_count,raw_first_iculos_status
+A,all,19771,1,19770,0.9999494208689494,1.0,15499,4271,,not stored
+A,test,3956,0,3956,1.0,1.0,3128,828,,not stored
+B,all,19380,2,19378,0.9998968008255934,1.0,17881,1497,,not stored
+B,test,3878,0,3878,1.0,1.0,3586,292,,not stored

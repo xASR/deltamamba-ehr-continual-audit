@@ -1,0 +1,173 @@
+{
+  "build_audit_receipts": {
+    "p12": {
+      "bytes": 122277,
+      "sha256": "82680e6110c7221565a251e772a4dce5b51af985962657bac91e7412bc85c4bf"
+    },
+    "p19": {
+      "bytes": 62315,
+      "sha256": "a442aa0c6efc2b58841e2a30efdb1b8cea251e6027cdbc5bc64870a5d58f33ea"
+    }
+  },
+  "datasets": {
+    "p12": {
+      "artifact_sha256": "69c08c4cad80a96b8ef9334318ac75898c370bf28affd13e4d770f732935b3ee",
+      "bootstrap_unit": "released ICU stay",
+      "dataset": "p12",
+      "manifest_sha256": "b9f56247ba0247a2106779a1a6baa8aabb7609ac5abd7f736256918408a26056",
+      "test_labels_sha256": "a11e8c8b9434e557761cc09be7b0c1ea1898752a8cca99ad0afde4d6f1d67839",
+      "test_records_by_domain": {
+        "1": 359,
+        "2": 512,
+        "3": 863,
+        "4": 687
+      }
+    },
+    "p19": {
+      "artifact_sha256": "5835aafa96e43031e30ea9d9bc5234383b2d65761b369e5c6ff8fcbaf9ffde74",
+      "bootstrap_unit": "released patient record",
+      "dataset": "p19",
+      "manifest_sha256": "be2032f36be81acbdb69d641c52c26aa288864f0b06dfc46fe6876316dbaafc5",
+      "test_labels_sha256": "43f4ee11ebb142ebfbe5346d05a3d58f37e3bb2b525518519f053395d5658baa",
+      "test_records_by_domain": {
+        "A": 3956,
+        "B": 3878
+      }
+    }
+  },
+  "lambda_cl": 100.0,
+  "lambda_lock_sha256": "2bdd2388522c9998bedc5001ba5b46c63b89e583a13c332a95840f4e0db9f566",
+  "official_releases": {
+    "p12": "https://physionet.org/content/challenge-2012/1.0.0/",
+    "p19": "https://physionet.org/content/challenge-2019/1.0.0/"
+  },
+  "phase1_code_sha256": "4061de88fedb66fd606811de456a688f29c11f27f0339f3edd8b276e4cd1cb42",
+  "phase1_scorer_sha256": "98595db8cac6e399b88dd3a7d78b92bcf4ca00f9ee54a9fc0db017cf28ebf452",
+  "phase2_protocol_sha256": "4d330ff7978f4e3c6ae88b45401240b740e690604f8b627d47ffe46c6203d7d8",
+  "private_transplant_logit_references": {
+    "bytes": 384865,
+    "sha256": "a6de6c74f718558eca37510b2a76eb6b4fac083b5a8e6e77dab7e184ba85d7bd"
+  },
+  "reproduction_layout": {
+    "aggregates": {
+      "results/blueprint/blueprint_number_lock.csv": "manuscript_kit/blueprint_number_lock.csv",
+      "results/blueprint/claims_to_evidence.csv": "manuscript_kit/claims_to_evidence.csv",
+      "results/blueprint/design_settings.csv": "manuscript_kit/design_settings.csv",
+      "results/phase1/bootstrap_contrasts.csv": "scored/bootstrap_contrasts.csv",
+      "results/phase1/compute_by_seed.csv": "scored/compute_by_seed.csv",
+      "results/phase1/compute_summary.csv": "scored/compute_summary.csv",
+      "results/phase1/compute_tables.tex": "scored/compute_tables.tex",
+      "results/phase1/decay_drift_by_seed.csv": "scored/decay_drift_by_seed.csv",
+      "results/phase1/decay_drift_summary.csv": "scored/decay_drift_summary.csv",
+      "results/phase1/density_by_seed.csv": "scored/density_by_seed.csv",
+      "results/phase1/density_summary.csv": "scored/density_summary.csv",
+      "results/phase1/diagnostics_tables.tex": "scored/diagnostics_tables.tex",
+      "results/phase1/metrics_by_seed.csv": "scored/metrics_by_seed.csv",
+      "results/phase1/metrics_summary.csv": "scored/metrics_summary.csv",
+      "results/phase1/rate_swap_by_seed.csv": "scored/rate_swap_by_seed.csv",
+      "results/phase1/rate_swap_summary.csv": "scored/rate_swap_summary.csv",
+      "results/phase1/results_tables.tex": "scored/results_tables.tex",
+      "results/phase1/score_audit.json": "scored/score_audit.json",
+      "results/phase2/bootstrap_contrasts.csv": "phase2_results/phase2_scored/bootstrap_contrasts.csv",
+      "results/phase2/contrasts.tex": "phase2_results/phase2_scored/contrasts.tex",
+      "results/phase2/curvature.csv": "phase2_results/phase2_scored/curvature.csv",
+      "results/phase2/endpoints_by_seed.csv": "phase2_results/phase2_scored/endpoints_by_seed.csv",
+      "results/phase2/endpoints_summary.csv": "phase2_results/phase2_scored/endpoints_summary.csv",
+      "results/phase2/metrics_by_seed.csv": "phase2_results/phase2_scored/metrics_by_seed.csv",
+      "results/phase2/metrics_summary.csv": "phase2_results/phase2_scored/metrics_summary.csv",
+      "results/phase2/performance.tex": "phase2_results/phase2_scored/performance.tex",
+      "results/phase2/phase2_score_audit.json": "phase2_results/phase2_scored/phase2_score_audit.json",
+      "results/phase2/scale_matching.csv": "phase2_results/phase2_scored/scale_matching.csv",
+      "results/phase2/updates.csv": "phase2_results/phase2_scored/updates.csv",
+      "results/phase2/updates_summary.csv": "phase2_results/phase2_scored/updates_summary.csv",
+      "results/phase2/val_drift_by_seed.csv": "phase2_results/phase2_scored/val_drift_by_seed.csv",
+      "results/phase2/val_drift_summary.csv": "phase2_results/phase2_scored/val_drift_summary.csv",
+      "results/stage1/clinical_workload_by_domain.csv": "manuscript_kit/addons/clinical_workload_by_domain.csv",
+      "results/stage1/clinical_workload_by_seed.csv": "manuscript_kit/addons/clinical_workload_by_seed.csv",
+      "results/stage1/clinical_workload_stream_macro.csv": "manuscript_kit/addons/clinical_workload_stream_macro.csv",
+      "results/stage1/holm_phase1_bwt.csv": "manuscript_kit/addons/holm_phase1_bwt.csv",
+      "results/stage1/p19_first_usable_hour_counts.csv": "manuscript_kit/addons/p19_first_usable_hour_counts.csv",
+      "results/stage1/p19_hour2_by_seed.csv": "manuscript_kit/addons/p19_hour2_by_seed.csv",
+      "results/stage1/p19_hour2_composite_contrasts.csv": "manuscript_kit/addons/p19_hour2_composite_contrasts.csv",
+      "results/stage1/p19_hour2_summary.csv": "manuscript_kit/addons/p19_hour2_summary.csv",
+      "results/stage1/parameter_counts.csv": "manuscript_kit/addons/parameter_counts.csv",
+      "results/stage1/schedule_value_summary.csv": "manuscript_kit/addons/schedule_value_summary.csv",
+      "results/stage1/seq_ft_forgetting_by_seed.csv": "manuscript_kit/addons/seq_ft_forgetting_by_seed.csv",
+      "results/stage1/seq_ft_forgetting_summary.csv": "manuscript_kit/addons/seq_ft_forgetting_summary.csv",
+      "results/stage1/sgfc_high_lambda.csv": "manuscript_kit/addons/sgfc_high_lambda.csv",
+      "results/stage1/transplant_checkpoint_receipts.csv": "manuscript_kit/addons/transplant_checkpoint_receipts.csv",
+      "results/stage1/transplant_timing_reference.csv": "manuscript_kit/addons/transplant_timing_reference.csv",
+      "results/stage1/upgrade_audit.json": "manuscript_kit/addons/upgrade_audit.json",
+      "results/stage2/test_descriptive/acquisition_bridge.csv": "transplant/scored/test_descriptive/acquisition_bridge.csv",
+      "results/stage2/test_descriptive/anova_totals.csv": "transplant/scored/test_descriptive/anova_totals.csv",
+      "results/stage2/test_descriptive/cell_ap.csv": "transplant/scored/test_descriptive/cell_ap.csv",
+      "results/stage2/test_descriptive/effects.csv": "transplant/scored/test_descriptive/effects.csv",
+      "results/stage2/test_descriptive/score_audit.json": "transplant/scored/test_descriptive/score_audit.json",
+      "results/stage2/val/acquisition_bridge.csv": "transplant/scored/val/acquisition_bridge.csv",
+      "results/stage2/val/anova_totals.csv": "transplant/scored/val/anova_totals.csv",
+      "results/stage2/val/cell_ap.csv": "transplant/scored/val/cell_ap.csv",
+      "results/stage2/val/effects.csv": "transplant/scored/val/effects.csv",
+      "results/stage2/val/score_audit.json": "transplant/scored/val/score_audit.json",
+      "results/stage3c/clinical_workload_val_tuned.csv": "manuscript_kit/addons/clinical_workload_val_tuned.csv",
+      "results/stage3c/clinical_workload_val_tuned_audit.json": "manuscript_kit/addons/clinical_workload_val_tuned_audit.json"
+    },
+    "code": {
+      "notebooks/Phase2_Kaggle.ipynb": "phase2/Phase2_Kaggle.ipynb",
+      "notebooks/Transplant_Kaggle.ipynb": "transplant/Transplant_Kaggle.ipynb",
+      "protocols/lambda_lock.json": "lambda_lock.json",
+      "protocols/phase1_targets.json": "phase2/phase1_targets.json",
+      "protocols/phase2_protocol.json": "phase2/phase2_protocol.json",
+      "protocols/transplant_protocol.json": "transplant/transplant_protocol.json",
+      "src/build_datasets.py": "build_datasets.py",
+      "src/diagnostics/clinical_workload_val_tuned.py": "manuscript_kit/addons/clinical_workload_val_tuned.py",
+      "src/diagnostics/run_upgrades.py": "manuscript_kit/addons/run_upgrades.py",
+      "src/figures/deltamamba_methodology.drawio": "manuscript_kit/figures/deltamamba_methodology.drawio",
+      "src/figures/make_figures.py": "manuscript_kit/make_figures.py",
+      "src/figures/stage3_evidence.py": "manuscript_kit/stage3_evidence.py",
+      "src/kaggle_launcher.py": "kaggle_launcher.py",
+      "src/models.py": "models.py",
+      "src/phase2/phase2_common.py": "phase2/phase2_common.py",
+      "src/phase2/phase2_run.py": "phase2/phase2_run.py",
+      "src/phase2/score_phase2.py": "phase2/score_phase2.py",
+      "src/phase2/test_phase2.py": "phase2/test_phase2.py",
+      "src/phase2/test_phase2_score.py": "phase2/test_phase2_score.py",
+      "src/score_results.py": "score_results.py",
+      "src/train_eval.py": "train_eval.py",
+      "src/transplant/build_logit_references.py": "transplant/build_logit_references.py",
+      "src/transplant/run_transplant.py": "transplant/run_transplant.py",
+      "src/transplant/score_transplant.py": "transplant/score_transplant.py",
+      "src/transplant/test_transplant.py": "transplant/test_transplant.py",
+      "src/transplant/transplant_common.py": "transplant/transplant_common.py"
+    }
+  },
+  "schema": 1,
+  "scoring_audit_receipts": {
+    "phase1": {
+      "bytes": 4769,
+      "sha256": "a7aae5c640883bb6eecba4f2c5f53f997c7bb0c8762ec360fd84d52e51c302f3"
+    },
+    "phase2": {
+      "bytes": 2663,
+      "sha256": "c7ff13a14589fe83435e997c0abd8867de17aaadf112d7b9ba49fcdbd1b3b812"
+    },
+    "stage1": {
+      "bytes": 4774,
+      "sha256": "e5dc57fd84b7017fe0b550e4feb64cdde6d872fe36afcc40b4ea4c9723950632"
+    },
+    "stage2_test_descriptive": {
+      "bytes": 1238,
+      "sha256": "712cdba5a0bca5c8f9043d15f6dd9ad5f2a98d22f813b41f6a9cc78af075d6d4"
+    },
+    "stage2_val": {
+      "bytes": 1224,
+      "sha256": "4a004a7d05e6f56fb38aae06d58d27e7a5e76a3409b87894edefcafd05a909d8"
+    }
+  },
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "stage1_script_sha256": "90765c1665b8b6569156d2f58470f6b777877699c2173b07fce0a9fe9c03176e",
+  "transplant_protocol_sha256": "1259ed80e25e0dbe375e4f4e66321d412c88478e3ffddd9b8ee9c32b5c738b92"
+}

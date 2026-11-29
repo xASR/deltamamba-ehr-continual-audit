@@ -1,0 +1,12 @@
+setting,value,provenance
+seq_ft_lr_divisor,5,Stage 3A instruction and earlier read-only Stage 1 trainer inspection (0.0002 for full Seq-FT and 0.001 for the shared-adapter updates)
+p12_landmark_hours,48,Locked P12 parser using the public PhysioNet 2012 first-48-hour window (Silva et al. 2012)
+p19_landmark_hours,12,Locked Stage 1 code audit in addons/upgrade_audit.json and the P19 study design
+fisher_sample,256,Locked Stage 1 code audit in addons/upgrade_audit.json code_audit.fisher_sample
+fisher_online_discount,0.9,Locked Stage 1 code audit in addons/upgrade_audit.json code_audit.fisher_online_discount
+primary_alpha,0.05,Phase 1 significance threshold in addons/holm_phase1_bwt.csv
+match_low,0.8,Previously recorded Phase 2 protocol margin for each seed-aggregated relative ratio
+match_high,1.25,Previously recorded Phase 2 protocol margin for each seed-aggregated relative ratio
+recall_low,0.5,Retrospective alert worksheet design
+recall_high,0.8,Retrospective alert worksheet design
+

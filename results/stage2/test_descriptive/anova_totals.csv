@@ -1,0 +1,9 @@
+stream,dataset,split,final_stage,domain,scope,n_records,n_positive,factorial_total_ss,grand_mean_ap
+p12,p12,test_descriptive,4,3,prior_domain,863,173,9.929206394679977e-06,0.5222298335100077
+p12,p12,test_descriptive,4,2,prior_domain,512,27,0.0010121623791428179,0.4432687130206971
+p12,p12,test_descriptive,4,1,prior_domain,359,47,7.29812804584922e-05,0.46421694590444235
+p12,p12,test_descriptive,4,,prior_macro,,,0.0001562392205894815,0.4765718308117157
+p19_ab,p19,test_descriptive,2,A,prior_domain,3956,281,4.638809437896349e-05,0.19320240567304076
+p19_ab,p19,test_descriptive,2,,prior_macro,,,4.638809437896349e-05,0.19320240567304076
+p19_ba,p19,test_descriptive,2,B,prior_domain,3878,161,0.00017438387967378375,0.10751392691045468
+p19_ba,p19,test_descriptive,2,,prior_macro,,,0.00017438387967378375,0.10751392691045468

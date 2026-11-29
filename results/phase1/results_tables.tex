@@ -1,0 +1,186 @@
+% Requires \usepackage{booktabs}
+
+\begin{table*}[t]
+\centering
+\caption{P12 final-stage test results (mean and SD across three seeds). Retained AP and BWT weight prior domains equally. AUROC, ECE, and Brier refer to the arriving domain after the update. ECE uses ten fixed probability bins.}
+\label{tab:deltamamba-final-p12}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Timing & Update & Incoming AP & Post AP & Retained AP & BWT & AUROC & ECE$_{10}$ & Brier \\
+\midrule
+Vanilla & Frozen & $0.400 \pm 0.029$ & $0.400 \pm 0.029$ & $0.470 \pm 0.016$ & $0.000 \pm 0.000$ & $0.760 \pm 0.020$ & $0.042 \pm 0.008$ & $0.114 \pm 0.003$ \\
+Vanilla & Seq-FT & $0.408 \pm 0.032$ & $0.500 \pm 0.013$ & $0.508 \pm 0.002$ & $0.019 \pm 0.019$ & $0.828 \pm 0.004$ & $0.030 \pm 0.004$ & $0.100 \pm 0.002$ \\
+Vanilla & Adapter naive & $0.411 \pm 0.033$ & $0.469 \pm 0.022$ & $0.508 \pm 0.019$ & $0.027 \pm 0.032$ & $0.821 \pm 0.015$ & $0.031 \pm 0.013$ & $0.104 \pm 0.003$ \\
+Vanilla & EWC & $0.413 \pm 0.030$ & $0.470 \pm 0.027$ & $0.509 \pm 0.019$ & $0.030 \pm 0.044$ & $0.821 \pm 0.013$ & $0.035 \pm 0.007$ & $0.103 \pm 0.003$ \\
+Vanilla & LwF & $0.410 \pm 0.026$ & $0.463 \pm 0.036$ & $0.505 \pm 0.005$ & $0.032 \pm 0.013$ & $0.813 \pm 0.022$ & $0.044 \pm 0.014$ & $0.107 \pm 0.005$ \\
+Vanilla & Replay & $0.391 \pm 0.017$ & $0.484 \pm 0.030$ & $0.508 \pm 0.024$ & $0.046 \pm 0.012$ & $0.831 \pm 0.011$ & $0.048 \pm 0.002$ & $0.104 \pm 0.005$ \\
+Vanilla & SGFC & $0.392 \pm 0.030$ & $0.464 \pm 0.032$ & $0.512 \pm 0.017$ & $0.041 \pm 0.038$ & $0.822 \pm 0.006$ & $0.038 \pm 0.014$ & $0.105 \pm 0.003$ \\
+Time embedding & Frozen & $0.433 \pm 0.005$ & $0.433 \pm 0.005$ & $0.477 \pm 0.004$ & $0.000 \pm 0.000$ & $0.782 \pm 0.012$ & $0.024 \pm 0.005$ & $0.109 \pm 0.001$ \\
+Time embedding & Seq-FT & $0.441 \pm 0.014$ & $0.495 \pm 0.022$ & $0.489 \pm 0.014$ & $-0.009 \pm 0.013$ & $0.827 \pm 0.009$ & $0.026 \pm 0.010$ & $0.102 \pm 0.002$ \\
+Time embedding & Adapter naive & $0.432 \pm 0.009$ & $0.481 \pm 0.029$ & $0.479 \pm 0.010$ & $-0.017 \pm 0.013$ & $0.810 \pm 0.006$ & $0.032 \pm 0.006$ & $0.105 \pm 0.002$ \\
+Time embedding & EWC & $0.436 \pm 0.005$ & $0.488 \pm 0.030$ & $0.479 \pm 0.008$ & $-0.016 \pm 0.013$ & $0.815 \pm 0.005$ & $0.035 \pm 0.006$ & $0.105 \pm 0.001$ \\
+Time embedding & LwF & $0.441 \pm 0.006$ & $0.485 \pm 0.014$ & $0.496 \pm 0.012$ & $0.005 \pm 0.007$ & $0.815 \pm 0.007$ & $0.029 \pm 0.003$ & $0.104 \pm 0.000$ \\
+Time embedding & Replay & $0.423 \pm 0.013$ & $0.469 \pm 0.044$ & $0.474 \pm 0.014$ & $-0.002 \pm 0.008$ & $0.816 \pm 0.019$ & $0.040 \pm 0.009$ & $0.106 \pm 0.005$ \\
+Time embedding & SGFC & $0.431 \pm 0.010$ & $0.478 \pm 0.030$ & $0.478 \pm 0.009$ & $-0.018 \pm 0.012$ & $0.809 \pm 0.007$ & $0.033 \pm 0.004$ & $0.105 \pm 0.002$ \\
+Direct $\Delta t$ & Frozen & $0.425 \pm 0.006$ & $0.425 \pm 0.006$ & $0.453 \pm 0.017$ & $0.000 \pm 0.000$ & $0.781 \pm 0.011$ & $0.036 \pm 0.017$ & $0.111 \pm 0.002$ \\
+Direct $\Delta t$ & Seq-FT & $0.445 \pm 0.010$ & $0.500 \pm 0.021$ & $0.466 \pm 0.019$ & $-0.005 \pm 0.007$ & $0.823 \pm 0.009$ & $0.028 \pm 0.005$ & $0.101 \pm 0.002$ \\
+Direct $\Delta t$ & Adapter naive & $0.434 \pm 0.007$ & $0.496 \pm 0.034$ & $0.468 \pm 0.022$ & $0.004 \pm 0.015$ & $0.816 \pm 0.003$ & $0.038 \pm 0.015$ & $0.103 \pm 0.002$ \\
+Direct $\Delta t$ & EWC & $0.434 \pm 0.007$ & $0.487 \pm 0.037$ & $0.475 \pm 0.012$ & $0.003 \pm 0.017$ & $0.815 \pm 0.005$ & $0.034 \pm 0.012$ & $0.104 \pm 0.003$ \\
+Direct $\Delta t$ & LwF & $0.435 \pm 0.004$ & $0.510 \pm 0.024$ & $0.473 \pm 0.028$ & $0.004 \pm 0.009$ & $0.829 \pm 0.005$ & $0.036 \pm 0.007$ & $0.102 \pm 0.003$ \\
+Direct $\Delta t$ & Replay & $0.437 \pm 0.008$ & $0.493 \pm 0.045$ & $0.457 \pm 0.015$ & $-0.010 \pm 0.006$ & $0.823 \pm 0.014$ & $0.027 \pm 0.006$ & $0.102 \pm 0.004$ \\
+Direct $\Delta t$ & SGFC & $0.436 \pm 0.024$ & $0.489 \pm 0.038$ & $0.463 \pm 0.010$ & $0.002 \pm 0.022$ & $0.812 \pm 0.008$ & $0.037 \pm 0.017$ & $0.104 \pm 0.003$ \\
+Decoupled & Frozen & $0.400 \pm 0.026$ & $0.400 \pm 0.026$ & $0.458 \pm 0.012$ & $0.000 \pm 0.000$ & $0.757 \pm 0.035$ & $0.023 \pm 0.007$ & $0.113 \pm 0.004$ \\
+Decoupled & Seq-FT & $0.419 \pm 0.015$ & $0.497 \pm 0.017$ & $0.485 \pm 0.011$ & $0.005 \pm 0.008$ & $0.818 \pm 0.005$ & $0.030 \pm 0.013$ & $0.102 \pm 0.000$ \\
+Decoupled & Adapter naive & $0.415 \pm 0.017$ & $0.473 \pm 0.037$ & $0.475 \pm 0.003$ & $0.003 \pm 0.019$ & $0.799 \pm 0.009$ & $0.032 \pm 0.012$ & $0.107 \pm 0.002$ \\
+Decoupled & EWC & $0.421 \pm 0.010$ & $0.474 \pm 0.036$ & $0.477 \pm 0.001$ & $0.006 \pm 0.011$ & $0.799 \pm 0.009$ & $0.031 \pm 0.013$ & $0.106 \pm 0.002$ \\
+Decoupled & LwF & $0.416 \pm 0.020$ & $0.510 \pm 0.027$ & $0.479 \pm 0.009$ & $0.003 \pm 0.006$ & $0.821 \pm 0.010$ & $0.032 \pm 0.011$ & $0.103 \pm 0.003$ \\
+Decoupled & Replay & $0.421 \pm 0.013$ & $0.486 \pm 0.054$ & $0.466 \pm 0.022$ & $0.004 \pm 0.013$ & $0.812 \pm 0.024$ & $0.038 \pm 0.017$ & $0.104 \pm 0.006$ \\
+Decoupled & SGFC & $0.408 \pm 0.021$ & $0.488 \pm 0.038$ & $0.476 \pm 0.016$ & $0.005 \pm 0.022$ & $0.810 \pm 0.017$ & $0.042 \pm 0.006$ & $0.105 \pm 0.003$ \\
+GRU-D & Sequential & $0.467 \pm 0.005$ & $0.581 \pm 0.004$ & $0.494 \pm 0.015$ & $-0.002 \pm 0.011$ & $0.857 \pm 0.005$ & $0.038 \pm 0.010$ & $0.093 \pm 0.001$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{P19 $A\to B$ final-stage test results (mean and SD across three seeds). Retained AP and BWT weight prior domains equally. AUROC, ECE, and Brier refer to the arriving domain after the update. ECE uses ten fixed probability bins.}
+\label{tab:deltamamba-final-p19-ab}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Timing & Update & Incoming AP & Post AP & Retained AP & BWT & AUROC & ECE$_{10}$ & Brier \\
+\midrule
+Vanilla & Frozen & $0.095 \pm 0.009$ & $0.095 \pm 0.009$ & $0.203 \pm 0.011$ & $0.000 \pm 0.000$ & $0.681 \pm 0.016$ & $0.005 \pm 0.004$ & $0.040 \pm 0.001$ \\
+Vanilla & Seq-FT & $0.095 \pm 0.009$ & $0.133 \pm 0.013$ & $0.169 \pm 0.017$ & $-0.034 \pm 0.008$ & $0.736 \pm 0.013$ & $0.008 \pm 0.004$ & $0.038 \pm 0.000$ \\
+Vanilla & Adapter naive & $0.095 \pm 0.009$ & $0.109 \pm 0.008$ & $0.176 \pm 0.012$ & $-0.027 \pm 0.005$ & $0.718 \pm 0.008$ & $0.009 \pm 0.002$ & $0.039 \pm 0.000$ \\
+Vanilla & EWC & $0.095 \pm 0.009$ & $0.115 \pm 0.015$ & $0.193 \pm 0.010$ & $-0.010 \pm 0.008$ & $0.720 \pm 0.020$ & $0.008 \pm 0.002$ & $0.039 \pm 0.000$ \\
+Vanilla & LwF & $0.095 \pm 0.009$ & $0.107 \pm 0.004$ & $0.187 \pm 0.012$ & $-0.016 \pm 0.008$ & $0.713 \pm 0.008$ & $0.004 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Vanilla & Replay & $0.095 \pm 0.009$ & $0.107 \pm 0.003$ & $0.157 \pm 0.006$ & $-0.046 \pm 0.017$ & $0.712 \pm 0.009$ & $0.009 \pm 0.003$ & $0.039 \pm 0.000$ \\
+Vanilla & SGFC & $0.095 \pm 0.009$ & $0.107 \pm 0.008$ & $0.176 \pm 0.007$ & $-0.027 \pm 0.005$ & $0.714 \pm 0.011$ & $0.010 \pm 0.003$ & $0.039 \pm 0.000$ \\
+Time embedding & Frozen & $0.089 \pm 0.008$ & $0.089 \pm 0.008$ & $0.201 \pm 0.008$ & $0.000 \pm 0.000$ & $0.670 \pm 0.021$ & $0.005 \pm 0.003$ & $0.039 \pm 0.000$ \\
+Time embedding & Seq-FT & $0.089 \pm 0.008$ & $0.116 \pm 0.013$ & $0.198 \pm 0.011$ & $-0.004 \pm 0.006$ & $0.727 \pm 0.007$ & $0.008 \pm 0.004$ & $0.039 \pm 0.000$ \\
+Time embedding & Adapter naive & $0.089 \pm 0.008$ & $0.109 \pm 0.003$ & $0.195 \pm 0.002$ & $-0.007 \pm 0.007$ & $0.726 \pm 0.003$ & $0.007 \pm 0.003$ & $0.039 \pm 0.000$ \\
+Time embedding & EWC & $0.089 \pm 0.008$ & $0.115 \pm 0.012$ & $0.193 \pm 0.008$ & $-0.008 \pm 0.008$ & $0.722 \pm 0.019$ & $0.007 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Time embedding & LwF & $0.089 \pm 0.008$ & $0.102 \pm 0.010$ & $0.200 \pm 0.006$ & $-0.002 \pm 0.002$ & $0.706 \pm 0.015$ & $0.004 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Time embedding & Replay & $0.089 \pm 0.008$ & $0.110 \pm 0.003$ & $0.179 \pm 0.015$ & $-0.022 \pm 0.010$ & $0.726 \pm 0.012$ & $0.008 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Time embedding & SGFC & $0.089 \pm 0.008$ & $0.106 \pm 0.002$ & $0.192 \pm 0.005$ & $-0.009 \pm 0.004$ & $0.719 \pm 0.008$ & $0.010 \pm 0.005$ & $0.039 \pm 0.000$ \\
+Direct $\Delta t$ & Frozen & $0.090 \pm 0.002$ & $0.090 \pm 0.002$ & $0.202 \pm 0.007$ & $0.000 \pm 0.000$ & $0.680 \pm 0.012$ & $0.004 \pm 0.004$ & $0.039 \pm 0.000$ \\
+Direct $\Delta t$ & Seq-FT & $0.090 \pm 0.002$ & $0.124 \pm 0.014$ & $0.191 \pm 0.021$ & $-0.011 \pm 0.018$ & $0.732 \pm 0.010$ & $0.005 \pm 0.002$ & $0.038 \pm 0.000$ \\
+Direct $\Delta t$ & Adapter naive & $0.090 \pm 0.002$ & $0.113 \pm 0.009$ & $0.185 \pm 0.023$ & $-0.016 \pm 0.022$ & $0.729 \pm 0.011$ & $0.007 \pm 0.002$ & $0.039 \pm 0.000$ \\
+Direct $\Delta t$ & EWC & $0.090 \pm 0.002$ & $0.108 \pm 0.004$ & $0.198 \pm 0.007$ & $-0.003 \pm 0.010$ & $0.721 \pm 0.008$ & $0.006 \pm 0.004$ & $0.039 \pm 0.000$ \\
+Direct $\Delta t$ & LwF & $0.090 \pm 0.002$ & $0.105 \pm 0.004$ & $0.199 \pm 0.009$ & $-0.003 \pm 0.002$ & $0.712 \pm 0.006$ & $0.004 \pm 0.003$ & $0.039 \pm 0.000$ \\
+Direct $\Delta t$ & Replay & $0.090 \pm 0.002$ & $0.112 \pm 0.003$ & $0.163 \pm 0.005$ & $-0.039 \pm 0.009$ & $0.728 \pm 0.005$ & $0.008 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Direct $\Delta t$ & SGFC & $0.090 \pm 0.002$ & $0.108 \pm 0.004$ & $0.185 \pm 0.007$ & $-0.017 \pm 0.009$ & $0.722 \pm 0.011$ & $0.012 \pm 0.004$ & $0.039 \pm 0.000$ \\
+Decoupled & Frozen & $0.090 \pm 0.003$ & $0.090 \pm 0.003$ & $0.201 \pm 0.008$ & $0.000 \pm 0.000$ & $0.677 \pm 0.012$ & $0.004 \pm 0.004$ & $0.039 \pm 0.000$ \\
+Decoupled & Seq-FT & $0.090 \pm 0.003$ & $0.122 \pm 0.017$ & $0.186 \pm 0.024$ & $-0.015 \pm 0.022$ & $0.729 \pm 0.013$ & $0.005 \pm 0.003$ & $0.038 \pm 0.000$ \\
+Decoupled & Adapter naive & $0.090 \pm 0.003$ & $0.113 \pm 0.006$ & $0.184 \pm 0.021$ & $-0.018 \pm 0.022$ & $0.732 \pm 0.010$ & $0.010 \pm 0.005$ & $0.039 \pm 0.000$ \\
+Decoupled & EWC & $0.090 \pm 0.003$ & $0.108 \pm 0.007$ & $0.195 \pm 0.005$ & $-0.006 \pm 0.003$ & $0.720 \pm 0.003$ & $0.009 \pm 0.003$ & $0.039 \pm 0.000$ \\
+Decoupled & LwF & $0.090 \pm 0.003$ & $0.104 \pm 0.002$ & $0.196 \pm 0.009$ & $-0.005 \pm 0.005$ & $0.712 \pm 0.006$ & $0.007 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Decoupled & Replay & $0.090 \pm 0.003$ & $0.110 \pm 0.004$ & $0.174 \pm 0.012$ & $-0.028 \pm 0.008$ & $0.730 \pm 0.004$ & $0.007 \pm 0.001$ & $0.039 \pm 0.000$ \\
+Decoupled & SGFC & $0.090 \pm 0.003$ & $0.106 \pm 0.001$ & $0.190 \pm 0.005$ & $-0.011 \pm 0.003$ & $0.717 \pm 0.006$ & $0.006 \pm 0.002$ & $0.039 \pm 0.000$ \\
+GRU-D & Sequential & $0.086 \pm 0.013$ & $0.133 \pm 0.010$ & $0.167 \pm 0.005$ & $-0.018 \pm 0.007$ & $0.735 \pm 0.012$ & $0.009 \pm 0.002$ & $0.039 \pm 0.000$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{P19 $B\to A$ final-stage test results (mean and SD across three seeds). Retained AP and BWT weight prior domains equally. AUROC, ECE, and Brier refer to the arriving domain after the update. ECE uses ten fixed probability bins.}
+\label{tab:deltamamba-final-p19-ba}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Timing & Update & Incoming AP & Post AP & Retained AP & BWT & AUROC & ECE$_{10}$ & Brier \\
+\midrule
+Vanilla & Frozen & $0.115 \pm 0.010$ & $0.115 \pm 0.010$ & $0.116 \pm 0.016$ & $0.000 \pm 0.000$ & $0.629 \pm 0.011$ & $0.032 \pm 0.013$ & $0.067 \pm 0.003$ \\
+Vanilla & Seq-FT & $0.115 \pm 0.010$ & $0.208 \pm 0.003$ & $0.127 \pm 0.021$ & $0.011 \pm 0.008$ & $0.745 \pm 0.002$ & $0.015 \pm 0.004$ & $0.062 \pm 0.000$ \\
+Vanilla & Adapter naive & $0.115 \pm 0.010$ & $0.199 \pm 0.005$ & $0.119 \pm 0.021$ & $0.004 \pm 0.009$ & $0.740 \pm 0.004$ & $0.013 \pm 0.001$ & $0.062 \pm 0.001$ \\
+Vanilla & EWC & $0.115 \pm 0.010$ & $0.202 \pm 0.007$ & $0.115 \pm 0.012$ & $-0.001 \pm 0.006$ & $0.738 \pm 0.003$ & $0.016 \pm 0.007$ & $0.063 \pm 0.000$ \\
+Vanilla & LwF & $0.115 \pm 0.010$ & $0.167 \pm 0.006$ & $0.123 \pm 0.017$ & $0.007 \pm 0.003$ & $0.704 \pm 0.015$ & $0.018 \pm 0.001$ & $0.064 \pm 0.001$ \\
+Vanilla & Replay & $0.115 \pm 0.010$ & $0.198 \pm 0.005$ & $0.103 \pm 0.018$ & $-0.013 \pm 0.031$ & $0.738 \pm 0.009$ & $0.020 \pm 0.005$ & $0.063 \pm 0.000$ \\
+Vanilla & SGFC & $0.115 \pm 0.010$ & $0.197 \pm 0.003$ & $0.115 \pm 0.016$ & $-0.001 \pm 0.003$ & $0.739 \pm 0.003$ & $0.016 \pm 0.001$ & $0.063 \pm 0.000$ \\
+Time embedding & Frozen & $0.117 \pm 0.009$ & $0.117 \pm 0.009$ & $0.135 \pm 0.010$ & $0.000 \pm 0.000$ & $0.632 \pm 0.007$ & $0.024 \pm 0.007$ & $0.066 \pm 0.000$ \\
+Time embedding & Seq-FT & $0.117 \pm 0.009$ & $0.203 \pm 0.008$ & $0.130 \pm 0.002$ & $-0.005 \pm 0.011$ & $0.743 \pm 0.002$ & $0.013 \pm 0.002$ & $0.062 \pm 0.001$ \\
+Time embedding & Adapter naive & $0.117 \pm 0.009$ & $0.201 \pm 0.003$ & $0.112 \pm 0.004$ & $-0.023 \pm 0.010$ & $0.745 \pm 0.002$ & $0.020 \pm 0.004$ & $0.063 \pm 0.001$ \\
+Time embedding & EWC & $0.117 \pm 0.009$ & $0.209 \pm 0.011$ & $0.120 \pm 0.007$ & $-0.015 \pm 0.016$ & $0.744 \pm 0.003$ & $0.018 \pm 0.007$ & $0.062 \pm 0.001$ \\
+Time embedding & LwF & $0.117 \pm 0.009$ & $0.177 \pm 0.007$ & $0.136 \pm 0.007$ & $0.002 \pm 0.005$ & $0.704 \pm 0.010$ & $0.013 \pm 0.008$ & $0.063 \pm 0.000$ \\
+Time embedding & Replay & $0.117 \pm 0.009$ & $0.201 \pm 0.003$ & $0.105 \pm 0.011$ & $-0.030 \pm 0.013$ & $0.736 \pm 0.004$ & $0.017 \pm 0.007$ & $0.063 \pm 0.001$ \\
+Time embedding & SGFC & $0.117 \pm 0.009$ & $0.201 \pm 0.005$ & $0.117 \pm 0.003$ & $-0.018 \pm 0.012$ & $0.744 \pm 0.004$ & $0.018 \pm 0.004$ & $0.063 \pm 0.000$ \\
+Direct $\Delta t$ & Frozen & $0.124 \pm 0.007$ & $0.124 \pm 0.007$ & $0.145 \pm 0.011$ & $0.000 \pm 0.000$ & $0.638 \pm 0.008$ & $0.033 \pm 0.009$ & $0.067 \pm 0.001$ \\
+Direct $\Delta t$ & Seq-FT & $0.124 \pm 0.007$ & $0.198 \pm 0.009$ & $0.125 \pm 0.008$ & $-0.020 \pm 0.014$ & $0.740 \pm 0.009$ & $0.017 \pm 0.005$ & $0.063 \pm 0.000$ \\
+Direct $\Delta t$ & Adapter naive & $0.124 \pm 0.007$ & $0.198 \pm 0.006$ & $0.118 \pm 0.007$ & $-0.027 \pm 0.016$ & $0.743 \pm 0.002$ & $0.019 \pm 0.005$ & $0.063 \pm 0.000$ \\
+Direct $\Delta t$ & EWC & $0.124 \pm 0.007$ & $0.199 \pm 0.004$ & $0.120 \pm 0.016$ & $-0.025 \pm 0.006$ & $0.741 \pm 0.005$ & $0.016 \pm 0.011$ & $0.063 \pm 0.000$ \\
+Direct $\Delta t$ & LwF & $0.124 \pm 0.007$ & $0.173 \pm 0.007$ & $0.143 \pm 0.008$ & $-0.002 \pm 0.004$ & $0.701 \pm 0.007$ & $0.017 \pm 0.007$ & $0.063 \pm 0.000$ \\
+Direct $\Delta t$ & Replay & $0.124 \pm 0.007$ & $0.201 \pm 0.004$ & $0.099 \pm 0.014$ & $-0.046 \pm 0.025$ & $0.735 \pm 0.004$ & $0.017 \pm 0.004$ & $0.063 \pm 0.001$ \\
+Direct $\Delta t$ & SGFC & $0.124 \pm 0.007$ & $0.200 \pm 0.005$ & $0.115 \pm 0.006$ & $-0.030 \pm 0.016$ & $0.744 \pm 0.004$ & $0.019 \pm 0.004$ & $0.063 \pm 0.000$ \\
+Decoupled & Frozen & $0.118 \pm 0.011$ & $0.118 \pm 0.011$ & $0.131 \pm 0.007$ & $0.000 \pm 0.000$ & $0.632 \pm 0.013$ & $0.026 \pm 0.008$ & $0.066 \pm 0.000$ \\
+Decoupled & Seq-FT & $0.118 \pm 0.011$ & $0.202 \pm 0.013$ & $0.119 \pm 0.005$ & $-0.012 \pm 0.006$ & $0.745 \pm 0.002$ & $0.015 \pm 0.002$ & $0.063 \pm 0.000$ \\
+Decoupled & Adapter naive & $0.118 \pm 0.011$ & $0.204 \pm 0.003$ & $0.102 \pm 0.012$ & $-0.028 \pm 0.010$ & $0.747 \pm 0.001$ & $0.020 \pm 0.005$ & $0.063 \pm 0.001$ \\
+Decoupled & EWC & $0.118 \pm 0.011$ & $0.205 \pm 0.008$ & $0.114 \pm 0.011$ & $-0.017 \pm 0.018$ & $0.742 \pm 0.004$ & $0.011 \pm 0.003$ & $0.062 \pm 0.000$ \\
+Decoupled & LwF & $0.118 \pm 0.011$ & $0.177 \pm 0.008$ & $0.133 \pm 0.003$ & $0.002 \pm 0.004$ & $0.703 \pm 0.009$ & $0.014 \pm 0.003$ & $0.063 \pm 0.000$ \\
+Decoupled & Replay & $0.118 \pm 0.011$ & $0.201 \pm 0.003$ & $0.097 \pm 0.023$ & $-0.034 \pm 0.018$ & $0.738 \pm 0.009$ & $0.017 \pm 0.005$ & $0.063 \pm 0.001$ \\
+Decoupled & SGFC & $0.118 \pm 0.011$ & $0.201 \pm 0.006$ & $0.101 \pm 0.011$ & $-0.030 \pm 0.013$ & $0.746 \pm 0.002$ & $0.018 \pm 0.005$ & $0.063 \pm 0.001$ \\
+GRU-D & Sequential & $0.116 \pm 0.004$ & $0.186 \pm 0.005$ & $0.126 \pm 0.005$ & $-0.007 \pm 0.003$ & $0.749 \pm 0.003$ & $0.019 \pm 0.004$ & $0.063 \pm 0.000$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{P12 reverse final-stage test results (mean and SD across three seeds). Retained AP and BWT weight prior domains equally. AUROC, ECE, and Brier refer to the arriving domain after the update. ECE uses ten fixed probability bins.}
+\label{tab:deltamamba-final-reverse-p12}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Timing & Update & Incoming AP & Post AP & Retained AP & BWT & AUROC & ECE$_{10}$ & Brier \\
+\midrule
+Vanilla & EWC & $0.424 \pm 0.021$ & $0.492 \pm 0.013$ & $0.489 \pm 0.022$ & $-0.012 \pm 0.018$ & $0.790 \pm 0.006$ & $0.022 \pm 0.005$ & $0.130 \pm 0.001$ \\
+Vanilla & SGFC & $0.405 \pm 0.040$ & $0.479 \pm 0.016$ & $0.484 \pm 0.013$ & $-0.008 \pm 0.012$ & $0.782 \pm 0.011$ & $0.021 \pm 0.009$ & $0.132 \pm 0.002$ \\
+Decoupled & EWC & $0.471 \pm 0.032$ & $0.500 \pm 0.020$ & $0.490 \pm 0.021$ & $-0.005 \pm 0.013$ & $0.790 \pm 0.016$ & $0.026 \pm 0.009$ & $0.130 \pm 0.003$ \\
+Decoupled & SGFC & $0.466 \pm 0.038$ & $0.505 \pm 0.027$ & $0.491 \pm 0.028$ & $0.003 \pm 0.008$ & $0.793 \pm 0.024$ & $0.029 \pm 0.005$ & $0.130 \pm 0.004$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Offline pooled anchors. Each metric is averaged equally across test domains before aggregation over seeds.}
+\label{tab:deltamamba-pooled}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Benchmark & AP & AUROC & ECE$_{10}$ & Brier \\
+\midrule
+P12 pooled & $0.507 \pm 0.024$ & $0.841 \pm 0.007$ & $0.036 \pm 0.006$ & $0.088 \pm 0.001$ \\
+P19 pooled & $0.157 \pm 0.011$ & $0.727 \pm 0.006$ & $0.012 \pm 0.007$ & $0.051 \pm 0.000$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Paired differences in final BWT. The interaction subtracts the Vanilla SGFC--EWC difference from the Decoupled SGFC--EWC difference. The percentile intervals use 2,000 paired record-level resamples, stratified within each domain by outcome. Predictions of all arms and seeds share each draw.}
+\label{tab:deltamamba-contrasts}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrr}
+\toprule
+Stream & Contrast & Estimate and seed SD & 95\% CI \\
+\midrule
+P12 & SGFC minus EWC (Decoupled) & $-0.001 \pm 0.016$ & $[-0.014,\ 0.010]$ \\
+P12 & Timing $\times$ update & $-0.012 \pm 0.010$ & $[-0.040,\ 0.009]$ \\
+P19 $A\to B$ & SGFC minus EWC (Decoupled) & $-0.005 \pm 0.001$ & $[-0.012,\ 0.003]$ \\
+P19 $A\to B$ & Timing $\times$ update & $0.012 \pm 0.003$ & $[0.000,\ 0.027]$ \\
+P19 $B\to A$ & SGFC minus EWC (Decoupled) & $-0.013 \pm 0.015$ & $[-0.025,\ -0.005]$ \\
+P19 $B\to A$ & Timing $\times$ update & $-0.013 \pm 0.022$ & $[-0.026,\ -0.002]$ \\
+P12 reverse & SGFC minus EWC (Decoupled) & $0.007 \pm 0.010$ & $[-0.009,\ 0.021]$ \\
+P12 reverse & Timing $\times$ update & $0.003 \pm 0.017$ & $[-0.018,\ 0.022]$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

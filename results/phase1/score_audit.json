@@ -1,0 +1,130 @@
+{
+  "bootstrap": {
+    "confidence_interval": "percentile, 2.5 and 97.5",
+    "generator": "PCG64",
+    "replicates": 2000,
+    "replicates_per_batch": 48,
+    "seed": 20261127,
+    "seed_combination": "mean per-seed contrast within each common record resample",
+    "strata": [
+      "dataset",
+      "domain_id",
+      "outcome"
+    ]
+  },
+  "checkpoints_omitted": 279,
+  "checkpoints_verified_on_disk": 0,
+  "code_sha256": "4061de88fedb66fd606811de456a688f29c11f27f0339f3edd8b276e4cd1cb42",
+  "datasets": {
+    "p12": {
+      "artifact_sha256": "69c08c4cad80a96b8ef9334318ac75898c370bf28affd13e4d770f732935b3ee",
+      "bootstrap_unit": "released ICU stay",
+      "dataset": "p12",
+      "manifest_sha256": "b9f56247ba0247a2106779a1a6baa8aabb7609ac5abd7f736256918408a26056",
+      "test_labels_sha256": "a11e8c8b9434e557761cc09be7b0c1ea1898752a8cca99ad0afde4d6f1d67839",
+      "test_records_by_domain": {
+        "1": 359,
+        "2": 512,
+        "3": 863,
+        "4": 687
+      }
+    },
+    "p19": {
+      "artifact_sha256": "5835aafa96e43031e30ea9d9bc5234383b2d65761b369e5c6ff8fcbaf9ffde74",
+      "bootstrap_unit": "released patient record",
+      "dataset": "p19",
+      "manifest_sha256": "be2032f36be81acbdb69d641c52c26aa288864f0b06dfc46fe6876316dbaafc5",
+      "test_labels_sha256": "43f4ee11ebb142ebfbe5346d05a3d58f37e3bb2b525518519f053395d5658baa",
+      "test_records_by_domain": {
+        "A": 3956,
+        "B": 3878
+      }
+    }
+  },
+  "diagnostics": {
+    "decay_distances": "L1 and L2 norms over the serialized grid, channels, and state coordinates",
+    "density_bins": "Source TRAIN quantiles with upper-inclusive bins: <=q25, (q25,q50], (q50,q75], >q75",
+    "rate_swap": "Swapped minus original for the same recipient and same Domain-1 records",
+    "undefined_density_ap": "Blank for quartile-domain cells without both outcomes"
+  },
+  "expected_prediction_rows": 3590268,
+  "extra_prediction_rows": 0,
+  "lambda_cl": 100.0,
+  "lambda_lock_sha256": "2bdd2388522c9998bedc5001ba5b46c63b89e583a13c332a95840f4e0db9f566",
+  "metrics": {
+    "auprc": "Non-interpolated AP ranked by logits, grouping score ties",
+    "bwt": "Mean over prior domains of evaluation-stage AP minus acquisition-stage AP",
+    "compute": "Peak PyTorch allocated MiB and sum of reported continual-update seconds",
+    "ece": "Ten equal-width probability bins, with 1 included in the last bin",
+    "retained": "Equal-weight macro mean over prior domains at the evaluation stage",
+    "seed_sd": "Sample standard deviation with ddof=1"
+  },
+  "missing_prediction_rows": 0,
+  "n_rate_swap_runs": 9,
+  "n_training_runs": 279,
+  "numpy_version": "2.5.3",
+  "outputs": {
+    "bootstrap_contrasts.csv": {
+      "rows": 8,
+      "sha256": "786756ad8d0508d27041b47fd14015e8b0cca2f52e57b382c56cbaaf0a54318f"
+    },
+    "compute_by_seed.csv": {
+      "rows": 288,
+      "sha256": "69aa09bd32765b266249d8d2086ff3d231a57be294df5540866ae3d0708820db"
+    },
+    "compute_summary.csv": {
+      "rows": 96,
+      "sha256": "76a136e7bed3c2d15e440fa9448c0f17dca0f60e25fc14024b01bd5b366c6406"
+    },
+    "compute_tables.tex": {
+      "sha256": "8248b49744ecb05a64fcf4ef88a9e9fb90c905a04f755c1f337f87b73784227c"
+    },
+    "decay_drift_by_seed.csv": {
+      "rows": 912,
+      "sha256": "9a337466ea19837959d0da4454361351e55416c1069d2e9d6d602e54d0b84458"
+    },
+    "decay_drift_summary.csv": {
+      "rows": 304,
+      "sha256": "97c16d6982a6db31c1087a2f81fc8326e080852069f1405aa11c6c8268ff06b3"
+    },
+    "density_by_seed.csv": {
+      "rows": 2976,
+      "sha256": "20f86caf5959a0d5c3f509bbf607cbe359a4a1d9b07fe7953c6b68ae8ead3426"
+    },
+    "density_summary.csv": {
+      "rows": 992,
+      "sha256": "1f1d82b9c3bf9854ada022c7be9ee878c4365426de95fc02ac48ef3764683e72"
+    },
+    "diagnostics_tables.tex": {
+      "sha256": "3078903cc6f63008314e77d9ba6eca4093aae92b623891d32ea4f717208cf055"
+    },
+    "metrics_by_seed.csv": {
+      "rows": 2478,
+      "sha256": "204a2092bb381f538e1b1a0ab8a04e2385260cbb02890e5ae8f7808523f23218"
+    },
+    "metrics_summary.csv": {
+      "rows": 826,
+      "sha256": "c4963077dccf43ac76163dd9066fa0cc117573ff65ba34ecb06a6876176f56cd"
+    },
+    "rate_swap_by_seed.csv": {
+      "rows": 18,
+      "sha256": "64697c0ff316faf81d83b39a7d145c7dead07cf29e5fed93d3075949ea1695b7"
+    },
+    "rate_swap_summary.csv": {
+      "rows": 6,
+      "sha256": "089d44201c05f77411e39b98456597e39782490944d44cf8fdce4c943e63e12b"
+    },
+    "results_tables.tex": {
+      "sha256": "3cb2380f2d76762827c2ff0e9249086c93d665dc0a57c25b6249d11bf1aab128"
+    }
+  },
+  "schema_version": 1,
+  "scorer_sha256": "98595db8cac6e399b88dd3a7d78b92bcf4ca00f9ee54a9fc0db017cf28ebf452",
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "status": "complete",
+  "verified_prediction_rows": 3590268
+}

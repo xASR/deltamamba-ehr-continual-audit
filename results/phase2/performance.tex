@@ -1,0 +1,61 @@
+\begin{table*}[t]
+\centering
+\caption{Final-stage performance across three seeds.}
+\label{tab:deltamamba-phase2-final}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrrr}
+\toprule
+Stream & Method & Scope & AP & AUROC & ECE & Brier \\
+\midrule
+p12 & adapter\_naive & post\_update & $0.473 \pm 0.037$ & $0.799 \pm 0.009$ & $0.032 \pm 0.012$ & $0.107 \pm 0.002$ \\
+p12 & adapter\_naive & retained\_macro & $0.475 \pm 0.003$ & $0.834 \pm 0.003$ & $0.038 \pm 0.007$ & $0.087 \pm 0.001$ \\
+p12 & ewc & post\_update & $0.474 \pm 0.036$ & $0.799 \pm 0.009$ & $0.031 \pm 0.013$ & $0.106 \pm 0.002$ \\
+p12 & ewc & retained\_macro & $0.477 \pm 0.001$ & $0.835 \pm 0.004$ & $0.038 \pm 0.007$ & $0.087 \pm 0.001$ \\
+p12 & lwf & post\_update & $0.510 \pm 0.027$ & $0.821 \pm 0.010$ & $0.032 \pm 0.011$ & $0.103 \pm 0.003$ \\
+p12 & lwf & retained\_macro & $0.479 \pm 0.009$ & $0.838 \pm 0.003$ & $0.049 \pm 0.009$ & $0.088 \pm 0.000$ \\
+p12 & paired & post\_update & $0.459 \pm 0.013$ & $0.798 \pm 0.011$ & $0.033 \pm 0.001$ & $0.108 \pm 0.001$ \\
+p12 & paired & retained\_macro & $0.477 \pm 0.015$ & $0.835 \pm 0.008$ & $0.046 \pm 0.011$ & $0.088 \pm 0.003$ \\
+p12 & seq\_ft & post\_update & $0.497 \pm 0.017$ & $0.818 \pm 0.005$ & $0.030 \pm 0.013$ & $0.102 \pm 0.000$ \\
+p12 & seq\_ft & retained\_macro & $0.485 \pm 0.011$ & $0.835 \pm 0.006$ & $0.040 \pm 0.004$ & $0.086 \pm 0.001$ \\
+p12 & sgfc & post\_update & $0.488 \pm 0.038$ & $0.810 \pm 0.017$ & $0.042 \pm 0.006$ & $0.105 \pm 0.003$ \\
+p12 & sgfc & retained\_macro & $0.476 \pm 0.016$ & $0.835 \pm 0.002$ & $0.035 \pm 0.003$ & $0.087 \pm 0.002$ \\
+p12 & sgfc\_matched & post\_update & $0.475 \pm 0.052$ & $0.802 \pm 0.020$ & $0.039 \pm 0.010$ & $0.107 \pm 0.004$ \\
+p12 & sgfc\_matched & retained\_macro & $0.473 \pm 0.010$ & $0.835 \pm 0.002$ & $0.041 \pm 0.009$ & $0.087 \pm 0.002$ \\
+p12 & shuffled & post\_update & $0.474 \pm 0.023$ & $0.805 \pm 0.019$ & $0.030 \pm 0.008$ & $0.106 \pm 0.002$ \\
+p12 & shuffled & retained\_macro & $0.487 \pm 0.013$ & $0.837 \pm 0.004$ & $0.054 \pm 0.007$ & $0.088 \pm 0.002$ \\
+p19\_ab & adapter\_naive & post\_update & $0.113 \pm 0.006$ & $0.732 \pm 0.010$ & $0.010 \pm 0.005$ & $0.039 \pm 0.000$ \\
+p19\_ab & adapter\_naive & retained\_macro & $0.184 \pm 0.021$ & $0.715 \pm 0.029$ & $0.017 \pm 0.005$ & $0.063 \pm 0.001$ \\
+p19\_ab & ewc & post\_update & $0.108 \pm 0.007$ & $0.720 \pm 0.003$ & $0.009 \pm 0.003$ & $0.039 \pm 0.000$ \\
+p19\_ab & ewc & retained\_macro & $0.195 \pm 0.005$ & $0.725 \pm 0.012$ & $0.014 \pm 0.012$ & $0.063 \pm 0.001$ \\
+p19\_ab & lwf & post\_update & $0.104 \pm 0.002$ & $0.712 \pm 0.006$ & $0.007 \pm 0.001$ & $0.039 \pm 0.000$ \\
+p19\_ab & lwf & retained\_macro & $0.196 \pm 0.009$ & $0.735 \pm 0.007$ & $0.012 \pm 0.002$ & $0.063 \pm 0.001$ \\
+p19\_ab & paired & post\_update & $0.107 \pm 0.004$ & $0.714 \pm 0.013$ & $0.007 \pm 0.005$ & $0.039 \pm 0.000$ \\
+p19\_ab & paired & retained\_macro & $0.189 \pm 0.009$ & $0.727 \pm 0.006$ & $0.014 \pm 0.002$ & $0.063 \pm 0.000$ \\
+p19\_ab & seq\_ft & post\_update & $0.122 \pm 0.017$ & $0.729 \pm 0.013$ & $0.005 \pm 0.003$ & $0.038 \pm 0.000$ \\
+p19\_ab & seq\_ft & retained\_macro & $0.186 \pm 0.024$ & $0.723 \pm 0.026$ & $0.024 \pm 0.014$ & $0.064 \pm 0.003$ \\
+p19\_ab & sgfc & post\_update & $0.106 \pm 0.001$ & $0.717 \pm 0.006$ & $0.006 \pm 0.002$ & $0.039 \pm 0.000$ \\
+p19\_ab & sgfc & retained\_macro & $0.190 \pm 0.005$ & $0.727 \pm 0.004$ & $0.015 \pm 0.003$ & $0.063 \pm 0.000$ \\
+p19\_ab & sgfc\_matched & post\_update & $0.106 \pm 0.001$ & $0.717 \pm 0.006$ & $0.006 \pm 0.002$ & $0.039 \pm 0.000$ \\
+p19\_ab & sgfc\_matched & retained\_macro & $0.190 \pm 0.005$ & $0.727 \pm 0.004$ & $0.015 \pm 0.003$ & $0.063 \pm 0.000$ \\
+p19\_ab & shuffled & post\_update & $0.096 \pm 0.003$ & $0.694 \pm 0.008$ & $0.008 \pm 0.002$ & $0.039 \pm 0.000$ \\
+p19\_ab & shuffled & retained\_macro & $0.199 \pm 0.006$ & $0.739 \pm 0.007$ & $0.014 \pm 0.007$ & $0.063 \pm 0.001$ \\
+p19\_ba & adapter\_naive & post\_update & $0.204 \pm 0.003$ & $0.747 \pm 0.001$ & $0.020 \pm 0.005$ & $0.063 \pm 0.001$ \\
+p19\_ba & adapter\_naive & retained\_macro & $0.102 \pm 0.012$ & $0.700 \pm 0.021$ & $0.010 \pm 0.001$ & $0.039 \pm 0.000$ \\
+p19\_ba & ewc & post\_update & $0.205 \pm 0.008$ & $0.742 \pm 0.004$ & $0.011 \pm 0.003$ & $0.062 \pm 0.000$ \\
+p19\_ba & ewc & retained\_macro & $0.114 \pm 0.011$ & $0.714 \pm 0.007$ & $0.008 \pm 0.003$ & $0.039 \pm 0.000$ \\
+p19\_ba & lwf & post\_update & $0.177 \pm 0.008$ & $0.703 \pm 0.009$ & $0.014 \pm 0.003$ & $0.063 \pm 0.000$ \\
+p19\_ba & lwf & retained\_macro & $0.133 \pm 0.003$ & $0.737 \pm 0.015$ & $0.010 \pm 0.009$ & $0.038 \pm 0.000$ \\
+p19\_ba & paired & post\_update & $0.196 \pm 0.005$ & $0.730 \pm 0.001$ & $0.018 \pm 0.005$ & $0.063 \pm 0.000$ \\
+p19\_ba & paired & retained\_macro & $0.129 \pm 0.009$ & $0.715 \pm 0.010$ & $0.009 \pm 0.004$ & $0.039 \pm 0.000$ \\
+p19\_ba & seq\_ft & post\_update & $0.202 \pm 0.013$ & $0.745 \pm 0.002$ & $0.015 \pm 0.002$ & $0.063 \pm 0.000$ \\
+p19\_ba & seq\_ft & retained\_macro & $0.119 \pm 0.005$ & $0.721 \pm 0.004$ & $0.006 \pm 0.002$ & $0.038 \pm 0.000$ \\
+p19\_ba & sgfc & post\_update & $0.201 \pm 0.006$ & $0.746 \pm 0.002$ & $0.018 \pm 0.005$ & $0.063 \pm 0.001$ \\
+p19\_ba & sgfc & retained\_macro & $0.101 \pm 0.011$ & $0.697 \pm 0.020$ & $0.010 \pm 0.002$ & $0.039 \pm 0.000$ \\
+p19\_ba & sgfc\_matched & post\_update & $0.201 \pm 0.006$ & $0.746 \pm 0.002$ & $0.018 \pm 0.005$ & $0.063 \pm 0.001$ \\
+p19\_ba & sgfc\_matched & retained\_macro & $0.101 \pm 0.011$ & $0.697 \pm 0.020$ & $0.010 \pm 0.002$ & $0.039 \pm 0.000$ \\
+p19\_ba & shuffled & post\_update & $0.144 \pm 0.012$ & $0.665 \pm 0.010$ & $0.013 \pm 0.006$ & $0.065 \pm 0.000$ \\
+p19\_ba & shuffled & retained\_macro & $0.132 \pm 0.004$ & $0.743 \pm 0.014$ & $0.011 \pm 0.001$ & $0.038 \pm 0.000$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

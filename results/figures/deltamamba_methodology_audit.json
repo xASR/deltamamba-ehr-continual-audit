@@ -1,0 +1,541 @@
+{
+  "input_hashes": {
+    "scored/score_audit.json": "a7aae5c640883bb6eecba4f2c5f53f997c7bb0c8762ec360fd84d52e51c302f3",
+    "scored/bootstrap_contrasts.csv": "786756ad8d0508d27041b47fd14015e8b0cca2f52e57b382c56cbaaf0a54318f",
+    "scored/compute_by_seed.csv": "69aa09bd32765b266249d8d2086ff3d231a57be294df5540866ae3d0708820db",
+    "scored/compute_summary.csv": "76a136e7bed3c2d15e440fa9448c0f17dca0f60e25fc14024b01bd5b366c6406",
+    "scored/compute_tables.tex": "8248b49744ecb05a64fcf4ef88a9e9fb90c905a04f755c1f337f87b73784227c",
+    "scored/decay_drift_by_seed.csv": "9a337466ea19837959d0da4454361351e55416c1069d2e9d6d602e54d0b84458",
+    "scored/decay_drift_summary.csv": "97c16d6982a6db31c1087a2f81fc8326e080852069f1405aa11c6c8268ff06b3",
+    "scored/density_by_seed.csv": "20f86caf5959a0d5c3f509bbf607cbe359a4a1d9b07fe7953c6b68ae8ead3426",
+    "scored/density_summary.csv": "1f1d82b9c3bf9854ada022c7be9ee878c4365426de95fc02ac48ef3764683e72",
+    "scored/diagnostics_tables.tex": "3078903cc6f63008314e77d9ba6eca4093aae92b623891d32ea4f717208cf055",
+    "scored/metrics_by_seed.csv": "204a2092bb381f538e1b1a0ab8a04e2385260cbb02890e5ae8f7808523f23218",
+    "scored/metrics_summary.csv": "c4963077dccf43ac76163dd9066fa0cc117573ff65ba34ecb06a6876176f56cd",
+    "scored/rate_swap_by_seed.csv": "64697c0ff316faf81d83b39a7d145c7dead07cf29e5fed93d3075949ea1695b7",
+    "scored/rate_swap_summary.csv": "089d44201c05f77411e39b98456597e39782490944d44cf8fdce4c943e63e12b",
+    "scored/results_tables.tex": "3cb2380f2d76762827c2ff0e9249086c93d665dc0a57c25b6249d11bf1aab128",
+    "phase2_results/phase2_scored/phase2_score_audit.json": "c7ff13a14589fe83435e997c0abd8867de17aaadf112d7b9ba49fcdbd1b3b812",
+    "phase2_results/phase2_scored/bootstrap_contrasts.csv": "18a1f1a6d44c2ad412971861f35ff8f6ce4878a0ccfcc38f1aef0495511cb6f6",
+    "phase2_results/phase2_scored/contrasts.tex": "ee16e334945e36db6ad09962ce1d63803c4af6edd4dab003680b108a6bd80612",
+    "phase2_results/phase2_scored/curvature.csv": "74a98bcf5f487291770ecf91a62b306411c8ab73b2477f7f10d48a56d1244514",
+    "phase2_results/phase2_scored/endpoints_by_seed.csv": "24a3795dccc73f4a5c88ae849d925eaa56a68c6373c6a87e33dfc73a962d562f",
+    "phase2_results/phase2_scored/endpoints_summary.csv": "e59ff93996e97ce0e3d1e5ed3ff33b8f52a53efe3aacb55f6dddb8832aecc27f",
+    "phase2_results/phase2_scored/metrics_by_seed.csv": "00ef38c74feecc939c30c69b024606ef19c98e11507a336d6643c83c1e1aa990",
+    "phase2_results/phase2_scored/metrics_summary.csv": "78642959004c15def36957ca4964427ce197907fbb7b19ef54ac6f69af45645e",
+    "phase2_results/phase2_scored/performance.tex": "f50462d3e4f7cdf8171f1016a9cd1a559115ce72813e678b17aaab028a94afa9",
+    "phase2_results/phase2_scored/scale_matching.csv": "8e966b665a15fd1faa796f69f692dbc7fa2bb20efa1cafc0fbda4477e85e0abc",
+    "phase2_results/phase2_scored/updates.csv": "6d72457b50ae120e7a8026d9ce56a2fea987d2844100db294ddf16e9ab40dc18",
+    "phase2_results/phase2_scored/updates_summary.csv": "302fb99a9dfb4c6eb21a1878cbdf6b662e31dc4cb13c1ffd8d971f432d6c7499",
+    "phase2_results/phase2_scored/val_drift_by_seed.csv": "554ae3ea242c01d790e4e7f24af1ed64424c2db9e7b2f44be55b0d7961c35f53",
+    "phase2_results/phase2_scored/val_drift_summary.csv": "ee7bb1dfadc3f1fb517479f2cc928583d4a00c145475628b6a2a40ea37b417fb",
+    "manuscript_kit/addons/upgrade_audit.json": "e5dc57fd84b7017fe0b550e4feb64cdde6d872fe36afcc40b4ea4c9723950632",
+    "manuscript_kit/addons/clinical_workload_by_seed.csv": "33ee210f2be24cc69c4c6494b1e95c5e1888a22f931a7e03a2bbf87ecdc97cad",
+    "manuscript_kit/addons/clinical_workload_by_domain.csv": "350a48b4ca5e5b593ce7c1b9944be31e2316234bd21888de166ff31a9a768966",
+    "manuscript_kit/addons/clinical_workload_stream_macro.csv": "1a61c8f947cb7627fdd8e93bba49a6de1baca7995fa890234563c2d8fe49059a",
+    "manuscript_kit/addons/p19_first_usable_hour_counts.csv": "95d07aae7f144d78a2453f116c24a0c271ccb7b1c2db2d57a2fd56eb6b0bc851",
+    "manuscript_kit/addons/p19_hour2_by_seed.csv": "6997149cad7112334cbfe19ab442d46a3f032f39dc311db12defb300d033793d",
+    "manuscript_kit/addons/p19_hour2_summary.csv": "bf741ab51cd301bdb6ede2f6677e29d7a2bee06788e3cb0bfc23516ecd272b2c",
+    "manuscript_kit/addons/p19_hour2_composite_contrasts.csv": "ee2e3e14b3800221822e4851f7e455582505a8dee560e461ac7bcfbaa48cf2af",
+    "manuscript_kit/addons/holm_phase1_bwt.csv": "eefa486dbaac6d12c238fc003ba98fd361101a10463e1caeff8ce5b38fe4b9cc",
+    "manuscript_kit/addons/seq_ft_forgetting_by_seed.csv": "5af824bc1a490ce6f5fcfe475e99dbff5a87d1e5a73a6796ee76c1f43ce2429a",
+    "manuscript_kit/addons/seq_ft_forgetting_summary.csv": "e9a97d5de75c5cbe2b985bc02de90ceadd7d07b81656ffcadb0c3c420be828b7",
+    "manuscript_kit/addons/sgfc_high_lambda.csv": "b186c9a37e96874a1dd061c776a1b5f793f23df099ff80f2f360f10ddbfc005f",
+    "manuscript_kit/addons/schedule_value_summary.csv": "786f92596e347d60ccb41f35fd4aca815a8583398d599918d4fd4afbd6ccc376",
+    "manuscript_kit/addons/parameter_counts.csv": "1d0b103e80f0e65903e8125a33d82c89b16668489e36cab3a5b196693cc9ed4c",
+    "manuscript_kit/addons/transplant_checkpoint_receipts.csv": "a847a2a325ca03e00b04ceb4b2788725584d374c4dc539801080e65d2cce8258",
+    "manuscript_kit/addons/transplant_timing_reference.csv": "c05dfa68c5890534fe6d5cc1316f9d1ab98cf4f492f33608237f0562dd6cb8e2",
+    "transplant/scored/val/score_audit.json": "4a004a7d05e6f56fb38aae06d58d27e7a5e76a3409b87894edefcafd05a909d8",
+    "transplant/scored/val/acquisition_bridge.csv": "166bb64b4f829d514886c2efffd8d2f44046893b6068edf48db646108af3f04e",
+    "transplant/scored/val/anova_totals.csv": "0812991867be13f1e6da914ffe101e6bad896049899823fee45d82ad9102796f",
+    "transplant/scored/val/cell_ap.csv": "79953732f44036b4b092d86e26658c25640af67b76e73bc0063498a8bc169759",
+    "transplant/scored/val/effects.csv": "7e2c3c2f9290f70aa325b75ca6b80d4197ef4cf043f6bf743ae0e4f5be84e589",
+    "transplant/scored/test_descriptive/score_audit.json": "712cdba5a0bca5c8f9043d15f6dd9ad5f2a98d22f813b41f6a9cc78af075d6d4",
+    "transplant/scored/test_descriptive/acquisition_bridge.csv": "5137f448c87e32427c2bc4129df0a71e37f03da8acea34835c44b99ea0c0b505",
+    "transplant/scored/test_descriptive/anova_totals.csv": "6e1eeb43f9b9fb17196a5b4ceaa649d75bbbbdfd8132f4b726f31d0594260aae",
+    "transplant/scored/test_descriptive/cell_ap.csv": "d6e00487e9559ffe1e91b02b0eec76a997d8013d090510196bd9bb18dc1b5f25",
+    "transplant/scored/test_descriptive/effects.csv": "c409231123e26e8d570f646aa2680a0b2d2ac72aa168e6f094c58274b6f46e33",
+    "manuscript_kit/design_settings.csv": "8c63f56f37949f0f69743bf8921f62877227012b07d6228254eb1b069384ab06",
+    "phase2/phase2_protocol.json": "4d330ff7978f4e3c6ae88b45401240b740e690604f8b627d47ffe46c6203d7d8",
+    "seed_11/lambda_lock.json": "2bdd2388522c9998bedc5001ba5b46c63b89e583a13c332a95840f4e0db9f566",
+    "processed/p12_audit.json": "82680e6110c7221565a251e772a4dce5b51af985962657bac91e7412bc85c4bf",
+    "processed/p19_audit.json": "a442aa0c6efc2b58841e2a30efdb1b8cea251e6027cdbc5bc64870a5d58f33ea"
+  },
+  "trainer_lf_sha256": {
+    "train_eval.py": "7e544a3bba3e44d1ba04ad6c52f9ac8650e73cc33c37e89ec0c89ff39fa77b31",
+    "build_datasets.py": "b8beec5a65062aadbbed93ca44342295f00c4b03c09706656a9acd06a388c35d",
+    "models.py": "37bee58565c49aeaafe4c1f6f7228f6847b933e84470fb5cfc7e742234536c18"
+  },
+  "rate_swap_max_abs_mean_ap": 0.00019106954799339346,
+  "prior_macro_decay_max_abs_ap": 0.0003963228796729686,
+  "max_decay_scope": "stream-macro prior-domain Shapley and main effect over both splits",
+  "wo_effect_test_p19_ba": {
+    "into_sgfc": 0.004934098500649964,
+    "into_ewc": -0.00408782616746078
+  },
+  "gradient_end_to_start_fold_range": [
+    5.630334567663767,
+    139.0669280168261
+  ],
+  "min_high_lambda_probe_residual_bound": 0.32982536044070554,
+  "template_name": "Mpox_Methodology_Connected.drawio",
+  "template_sha256": "71c82c3e0a561312e3f344688412ded044af7045476bf89024847cb12782007e",
+  "diagram_sha256": "8c57dcedaa934ef5df54e356fc582d1542ff67ccc30bb1ec566d002523e6ac97",
+  "status": "xml_and_font_fit_verified",
+  "frame_px": [
+    1760,
+    1700
+  ],
+  "connectors": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "B",
+      "G"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "D",
+      "E"
+    ],
+    [
+      "E",
+      "F"
+    ],
+    [
+      "F",
+      "H"
+    ],
+    [
+      "G",
+      "H"
+    ],
+    [
+      "H",
+      "I"
+    ]
+  ],
+  "text_fit": [
+    {
+      "id": "A-head",
+      "font_px": 25,
+      "horizontal_padding_px": 24.05,
+      "vertical_padding_px": 49.75,
+      "text": [
+        "A. COHORT INVENTORY & LANDMARKS"
+      ]
+    },
+    {
+      "id": "A-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 78.0,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "PhysioNet 2012 (P12)",
+        "12,000 stays · 4 ICUs · 37 + 2 predictors",
+        "48 h landmark · in-hospital mortality"
+      ]
+    },
+    {
+      "id": "A-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 167.0,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "P19 · 39,151 eligible of 40,336",
+        "2 hospitals · 34 + 2 predictors",
+        "12 h landmark · incident sepsis"
+      ]
+    },
+    {
+      "id": "A-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 56.0,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "Preprocessing",
+        "Source-TRAIN median and IQR scaling",
+        "Missingness masks and landmark recency"
+      ]
+    },
+    {
+      "id": "B-head",
+      "font_px": 30,
+      "horizontal_padding_px": 50.02,
+      "vertical_padding_px": 44.1,
+      "text": [
+        "B. SEALED-TEST GOVERNANCE"
+      ]
+    },
+    {
+      "id": "B-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 43.06,
+      "vertical_padding_px": 45.76,
+      "text": [
+        "Stratified salted-hash allocation",
+        "70% TRAIN · 10% VAL · 20% test targets"
+      ]
+    },
+    {
+      "id": "B-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 94.0,
+      "vertical_padding_px": 45.76,
+      "text": [
+        "Offline outcome vault",
+        "GPU artifact seals test outcomes at −1"
+      ]
+    },
+    {
+      "id": "B-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 67.0,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "SHA-256 lineage",
+        "Data manifests, locked code, checkpoints",
+        "and prediction receipts"
+      ]
+    },
+    {
+      "id": "C-head",
+      "font_px": 30,
+      "horizontal_padding_px": 46.08,
+      "vertical_padding_px": 44.1,
+      "text": [
+        "C. PHASE 1 FACTORIAL DESIGN"
+      ]
+    },
+    {
+      "id": "C-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 216.03,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "4 timing variants",
+        "Vanilla · Time embedding",
+        "Direct Δt · Decoupled"
+      ]
+    },
+    {
+      "id": "C-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 133.02,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "7 update rules",
+        "Frozen · Seq-FT · Adapter · EWC",
+        "LwF · Replay · SGFC"
+      ]
+    },
+    {
+      "id": "C-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 162.0,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "Anchors and order sensitivity",
+        "GRU-D · Pooled · reversed P12",
+        "Seeds 11, 23, 47"
+      ]
+    },
+    {
+      "id": "D-head",
+      "font_px": 30,
+      "horizontal_padding_px": 26.05,
+      "vertical_padding_px": 36.1,
+      "text": [
+        "D. TRAINING & CONSOLIDATION"
+      ]
+    },
+    {
+      "id": "D-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 154.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Deterministic FP32 CUDA",
+        "Selective SSM · rank-4 adapters"
+      ]
+    },
+    {
+      "id": "D-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 115.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "AdamW · patience 5",
+        "Adapter LR 1e−3 · Seq-FT LR 2e−4"
+      ]
+    },
+    {
+      "id": "D-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 102.05,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Model-expected Fisher · 256 TRAIN",
+        "γ = 0.9 · λ = 100 (locked on P12 VAL)"
+      ]
+    },
+    {
+      "id": "D-card-4",
+      "font_px": 20,
+      "horizontal_padding_px": 60.02,
+      "vertical_padding_px": 10.2,
+      "text": [
+        "Unpenalized in SGFC",
+        "Head ≈ 82.2% of adapter-mode trainable weights",
+        "Output projection wₒ also unpenalized"
+      ]
+    },
+    {
+      "id": "E-head",
+      "font_px": 27,
+      "horizontal_padding_px": 28.08,
+      "vertical_padding_px": 39.49,
+      "text": [
+        "E. PHASE 1 SCORING & RATE SWAPS"
+      ]
+    },
+    {
+      "id": "E-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 34.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Verified Phase 1 inventory",
+        "279 benchmark + 9 reciprocal swap records"
+      ]
+    },
+    {
+      "id": "E-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 58.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Paired bootstrap",
+        "2,000 draws · conditional on 3 fitted seeds"
+      ]
+    },
+    {
+      "id": "E-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 102.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Holm adjustment (α = 0.05)",
+        "0 of 4 primary BWT contrasts passed"
+      ]
+    },
+    {
+      "id": "E-card-4",
+      "font_px": 24,
+      "horizontal_padding_px": 141.02,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Source-domain rate swaps",
+        "Largest |mean ΔAP| ≈ 0.00019107"
+      ]
+    },
+    {
+      "id": "F-head",
+      "font_px": 26,
+      "horizontal_padding_px": 175.08,
+      "vertical_padding_px": 11.24,
+      "text": [
+        "F. PHASE 2 EXPLORATORY",
+        "REUSED HOLDOUT"
+      ]
+    },
+    {
+      "id": "F-card-1",
+      "font_px": 23,
+      "horizontal_padding_px": 31.0,
+      "vertical_padding_px": 26.02,
+      "text": [
+        "Part A: scale search",
+        "λ ∈ {10², …, 10⁶} · 0/5 arrivals matched EWC"
+      ]
+    },
+    {
+      "id": "F-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 37.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "TRAIN gradient ratio: 5.6–139.1× end/start",
+        "min |1 − r| = 0.330 at high λ"
+      ]
+    },
+    {
+      "id": "F-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 108.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Part B: value distillation",
+        "Own versus shuffled schedule · T = 2"
+      ]
+    },
+    {
+      "id": "F-card-4",
+      "font_px": 24,
+      "horizontal_padding_px": 115.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "P19 composite vs LwF: inconclusive",
+        "+0.00276 [−0.00371, +0.00835]"
+      ]
+    },
+    {
+      "id": "G-head",
+      "font_px": 25,
+      "horizontal_padding_px": 38.03,
+      "vertical_padding_px": 41.75,
+      "text": [
+        "G. STAGE 2 COMPONENT TRANSPLANT"
+      ]
+    },
+    {
+      "id": "G-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 110.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "18 verified final Phase 1 checkpoints",
+        "Decoupled SGFC and EWC"
+      ]
+    },
+    {
+      "id": "G-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 73.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "2³ factorial over checkpoint components",
+        "H: head · P: non-rate SSM · T: decay"
+      ]
+    },
+    {
+      "id": "G-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 91.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Context-specific wₒ swaps",
+        "Both original models used as receivers"
+      ]
+    },
+    {
+      "id": "G-card-4",
+      "font_px": 24,
+      "horizontal_padding_px": 143.06,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "VAL first, descriptive test second",
+        "90 inference configurations"
+      ]
+    },
+    {
+      "id": "H-head",
+      "font_px": 24,
+      "horizontal_padding_px": 26.05,
+      "vertical_padding_px": 42.88,
+      "text": [
+        "H. LOCALIZATION & WORKLOAD AUDITS"
+      ]
+    },
+    {
+      "id": "H-card-1",
+      "font_px": 20,
+      "horizontal_padding_px": 114.02,
+      "vertical_padding_px": 10.2,
+      "text": [
+        "Shapley and factorial main effects",
+        "Prior-domain macro decay |ΔAP| ≤ 0.00040",
+        "Across streams and both splits"
+      ]
+    },
+    {
+      "id": "H-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 53.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "P19 B→A descriptive wₒ swaps",
+        "Into SGFC +0.00493 · into EWC −0.00409"
+      ]
+    },
+    {
+      "id": "H-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 31.08,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "Alert workload at 50% and 80% recall",
+        "Test-tuned and VAL-locked where available"
+      ]
+    },
+    {
+      "id": "H-card-4",
+      "font_px": 24,
+      "horizontal_padding_px": 150.0,
+      "vertical_padding_px": 23.76,
+      "text": [
+        "First-usable-hour P19 sensitivity",
+        "6,714 test stays in proxy subset"
+      ]
+    },
+    {
+      "id": "I-head",
+      "font_px": 30,
+      "horizontal_padding_px": 38.02,
+      "vertical_padding_px": 36.1,
+      "text": [
+        "I. STUDY SCOPE & BOUNDARIES"
+      ]
+    },
+    {
+      "id": "I-card-1",
+      "font_px": 24,
+      "horizontal_padding_px": 68.03,
+      "vertical_padding_px": 18.64,
+      "text": [
+        "Reused holdout",
+        "Phase 2 is post-diagnostic exploratory",
+        "Transplant test estimates are descriptive"
+      ]
+    },
+    {
+      "id": "I-card-2",
+      "font_px": 24,
+      "horizontal_padding_px": 109.0,
+      "vertical_padding_px": 45.76,
+      "text": [
+        "Paired intervals condition on 3 seeds",
+        "They omit fit-to-fit variation"
+      ]
+    },
+    {
+      "id": "I-card-3",
+      "font_px": 24,
+      "horizontal_padding_px": 70.0,
+      "vertical_padding_px": 45.76,
+      "text": [
+        "External validation remains outstanding",
+        "Clinical deployment requires evaluation"
+      ]
+    }
+  ]
+}

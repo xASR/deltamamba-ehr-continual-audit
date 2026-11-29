@@ -1,0 +1,11 @@
+dataset,timing,dynamic_features,allocated_parameters,full_trainable,adapter_update_trainable,readout_parameters,ewc_effective_and_head_coordinates,sgfc_effective_coordinates,receipt_runs_checked
+p12,vanilla,37,36351,34183,12153,9985,22713,7252,3
+p12,time_embedding,37,36351,34183,12153,9985,22713,7252,3
+p12,direct_dt,37,36351,34183,12153,9985,22713,7252,3
+p12,decoupled,37,36351,34183,12153,9985,22713,7252,18
+p12,grud,37,38539,38539,,9345,,,3
+p19,vanilla,34,31821,29821,11217,9217,20097,6256,6
+p19,time_embedding,34,31821,29821,11217,9217,20097,6256,6
+p19,direct_dt,34,31821,29821,11217,9217,20097,6256,6
+p19,decoupled,34,31821,29821,11217,9217,20097,6256,24
+p19,grud,34,36805,36805,,8961,,,6

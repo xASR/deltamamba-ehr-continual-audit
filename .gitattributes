@@ -1,0 +1,4 @@
+# Preserve the receipts across platforms and Git configurations.
+* -text
+*.png binary
+*.pdf binary

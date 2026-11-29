@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="mpox-methodology-fixed" name="DeltaMamba-EHR methodology">
+    <mxGraphModel dx="3323" dy="1813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="outer-frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="1700" width="1760" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="A-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 25px; line-height: 1.13;&quot;&gt;A. COHORT INVENTORY &amp;amp; LANDMARKS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="520" x="60" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="A-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="370" width="520" x="60" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="B-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 30px; line-height: 1.13;&quot;&gt;B. SEALED-TEST GOVERNANCE&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="520" x="640" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="B-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="370" width="520" x="640" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="C-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 30px; line-height: 1.13;&quot;&gt;C. PHASE 1 FACTORIAL DESIGN&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="520" x="1220" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="C-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="370" width="520" x="1220" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="F-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 26px; line-height: 1.13;&quot;&gt;F. PHASE 2 EXPLORATORY&lt;br&gt;REUSED HOLDOUT&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="520" x="60" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="F-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="390" width="520" x="60" y="778" as="geometry" />
+        </mxCell>
+        <mxCell id="E-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 27px; line-height: 1.13;&quot;&gt;E. PHASE 1 SCORING &amp;amp; RATE SWAPS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="520" x="640" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="E-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="390" width="520" x="640" y="778" as="geometry" />
+        </mxCell>
+        <mxCell id="D-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 30px; line-height: 1.13;&quot;&gt;D. TRAINING &amp;amp; CONSOLIDATION&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="520" x="1220" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="D-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="390" width="520" x="1220" y="778" as="geometry" />
+        </mxCell>
+        <mxCell id="G-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 25px; line-height: 1.13;&quot;&gt;G. STAGE 2 COMPONENT TRANSPLANT&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="520" x="60" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="G-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="390" width="520" x="60" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="H-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;H. LOCALIZATION &amp;amp; WORKLOAD AUDITS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="520" x="640" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="H-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="390" width="520" x="640" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="I-head" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=22;fontStyle=1;" value="&lt;font style=&quot;font-size: 30px; line-height: 1.13;&quot;&gt;I. STUDY SCOPE &amp;amp; BOUNDARIES&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="520" x="1220" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="I-frame" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.8;dashed=1;dashPattern=8 5;" value="" vertex="1">
+          <mxGeometry height="390" width="520" x="1220" y="1318" as="geometry" />
+        </mxCell>
+        <mxCell id="A-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;PhysioNet 2012 (P12)&lt;br&gt;12,000 stays · 4 ICUs · 37 + 2 predictors&lt;br&gt;48 h landmark · in-hospital mortality&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="78" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="A-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;P19 · 39,151 eligible of 40,336&lt;br&gt;2 hospitals · 34 + 2 predictors&lt;br&gt;12 h landmark · incident sepsis&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="78" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="A-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Preprocessing&lt;br&gt;Source-TRAIN median and IQR scaling&lt;br&gt;Missingness masks and landmark recency&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="78" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="B-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Stratified salted-hash allocation&lt;br&gt;70% TRAIN · 10% VAL · 20% test targets&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="658" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="B-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Offline outcome vault&lt;br&gt;GPU artifact seals test outcomes at −1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="658" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="B-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;SHA-256 lineage&lt;br&gt;Data manifests, locked code, checkpoints&lt;br&gt;and prediction receipts&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="658" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="C-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;4 timing variants&lt;br&gt;Vanilla · Time embedding&lt;br&gt;Direct Δt · Decoupled&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="1238" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="C-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;7 update rules&lt;br&gt;Frozen · Seq-FT · Adapter · EWC&lt;br&gt;LwF · Replay · SGFC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="1238" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="C-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Anchors and order sensitivity&lt;br&gt;GRU-D · Pooled · reversed P12&lt;br&gt;Seeds 11, 23, 47&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="1238" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="D-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Deterministic FP32 CUDA&lt;br&gt;Selective SSM · rank-4 adapters&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="1238" y="802" as="geometry" />
+        </mxCell>
+        <mxCell id="D-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;AdamW · patience 5&lt;br&gt;Adapter LR 1e−3 · Seq-FT LR 2e−4&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="1238" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="D-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Model-expected Fisher · 256 TRAIN&lt;br&gt;γ = 0.9 · λ = 100 (locked on P12 VAL)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="1238" y="978" as="geometry" />
+        </mxCell>
+        <mxCell id="D-card-4" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px; line-height: 1.13;&quot;&gt;Unpenalized in SGFC&lt;br&gt;Head ≈ 82.2% of adapter-mode trainable weights&lt;br&gt;Output projection wₒ also unpenalized&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="1238" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="E-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Verified Phase 1 inventory&lt;br&gt;279 benchmark + 9 reciprocal swap records&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="802" as="geometry" />
+        </mxCell>
+        <mxCell id="E-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Paired bootstrap&lt;br&gt;2,000 draws · conditional on 3 fitted seeds&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="E-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Holm adjustment (α = 0.05)&lt;br&gt;0 of 4 primary BWT contrasts passed&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="978" as="geometry" />
+        </mxCell>
+        <mxCell id="E-card-4" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Source-domain rate swaps&lt;br&gt;Largest |mean ΔAP| ≈ 0.00019107&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="F-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 23px; line-height: 1.13;&quot;&gt;Part A: scale search&lt;br&gt;λ ∈ {10², …, 10⁶} · 0/5 arrivals matched EWC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="802" as="geometry" />
+        </mxCell>
+        <mxCell id="F-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;TRAIN gradient ratio: 5.6–139.1× end/start&lt;br&gt;min |1 − r| = 0.330 at high λ&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="F-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Part B: value distillation&lt;br&gt;Own versus shuffled schedule · T = 2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="978" as="geometry" />
+        </mxCell>
+        <mxCell id="F-card-4" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;P19 composite vs LwF: inconclusive&lt;br&gt;+0.00276 [−0.00371, +0.00835]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="1066" as="geometry" />
+        </mxCell>
+        <mxCell id="G-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;18 verified final Phase 1 checkpoints&lt;br&gt;Decoupled SGFC and EWC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="1342" as="geometry" />
+        </mxCell>
+        <mxCell id="G-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;2³ factorial over checkpoint components&lt;br&gt;H: head · P: non-rate SSM · T: decay&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="G-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Context-specific wₒ swaps&lt;br&gt;Both original models used as receivers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="1518" as="geometry" />
+        </mxCell>
+        <mxCell id="G-card-4" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;VAL first, descriptive test second&lt;br&gt;90 inference configurations&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="78" y="1606" as="geometry" />
+        </mxCell>
+        <mxCell id="H-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px; line-height: 1.13;&quot;&gt;Shapley and factorial main effects&lt;br&gt;Prior-domain macro decay |ΔAP| ≤ 0.00040&lt;br&gt;Across streams and both splits&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="1342" as="geometry" />
+        </mxCell>
+        <mxCell id="H-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;P19 B→A descriptive wₒ swaps&lt;br&gt;Into SGFC +0.00493 · into EWC −0.00409&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="H-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Alert workload at 50% and 80% recall&lt;br&gt;Test-tuned and VAL-locked where available&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="1518" as="geometry" />
+        </mxCell>
+        <mxCell id="H-card-4" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;First-usable-hour P19 sensitivity&lt;br&gt;6,714 test stays in proxy subset&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="484" x="658" y="1606" as="geometry" />
+        </mxCell>
+        <mxCell id="I-card-1" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Reused holdout&lt;br&gt;Phase 2 is post-diagnostic exploratory&lt;br&gt;Transplant test estimates are descriptive&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="1238" y="1349" as="geometry" />
+        </mxCell>
+        <mxCell id="I-card-2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;Paired intervals condition on 3 seeds&lt;br&gt;They omit fit-to-fit variation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="1238" y="1463" as="geometry" />
+        </mxCell>
+        <mxCell id="I-card-3" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=3;fontFamily=Times New Roman;fontSize=20;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 24px; line-height: 1.13;&quot;&gt;External validation remains outstanding&lt;br&gt;Clinical deployment requires evaluation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="484" x="1238" y="1577" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-A-B" edge="1" parent="1" source="A-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="B-frame" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-B-C" edge="1" parent="1" source="B-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="C-frame" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-C-D" edge="1" parent="1" source="C-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="D-head" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-D-E" edge="1" parent="1" source="D-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="E-frame" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-E-F" edge="1" parent="1" source="E-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="F-frame" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-B-G" edge="1" parent="1" source="B-frame" style="noEdgeStyle=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="G-head" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="648" />
+              <mxPoint x="40" y="648" />
+              <mxPoint x="40" y="1199" />
+              <mxPoint x="320" y="1199" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-G-H" edge="1" parent="1" source="G-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="H-frame" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-H-I" edge="1" parent="1" source="H-frame" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=6 5;" target="I-frame" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-F-H" edge="1" parent="1" source="F-frame" style="noEdgeStyle=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="H-head" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="476.0" y="1199" />
+              <mxPoint x="900" y="1199" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
